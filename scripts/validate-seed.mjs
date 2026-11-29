@@ -9,7 +9,7 @@ const here = path.dirname(fileURLToPath(import.meta.url));
 const file = process.argv[2] ?? path.join(here, '..', 'supabase', 'seed', 'names_starter.sql');
 const sql = fs.readFileSync(file, 'utf8');
 
-const ORIGINS = ['English','Irish','Scottish','Welsh','French','Spanish','Italian','German','Scandinavian','Greek','Latin','Hebrew','Arabic','Indian','Japanese','African','Slavic','Celtic','Other'];
+const ORIGINS = ['English','Irish','Scottish','Welsh','French','Spanish','Italian','German','Scandinavian','Portuguese','Greek','Latin','Hebrew','Arabic','Indian','Japanese','African','Slavic','Celtic','Other'];
 const STYLES = ['classic','modern','vintage','nature','short','long','strong','soft','royal','literary','biblical','mythological','unisex-feel','playful','elegant'];
 const GENDERS = ['boy','girl','neutral'];
 

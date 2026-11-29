@@ -35,6 +35,9 @@ All functions are `security definer`, `set search_path = ''`, callable only by `
 - `suggest_names` applies it to the starter deck and the taste-ranked deck. A name with no market rows at all passes any market filter (no per-market data exists until the import); a name that has market rows but none in the nursery's markets is never served.
 - `nurseries_origins_count` is now 20 (Portuguese made 20 origins).
 
+## National name statistics import (issue #13)
+See `docs/names-import.md`. Generated `supabase/seed/names_import.sql` adds tagged names and market rows after `names_starter.sql`; `node scripts/names/validate-import.mjs` checks it.
+
 ## Starter name data contract
 Columns: `name`, `gender` (`boy`|`girl`|`neutral`), `origins` (values from the list below), `meaning` (one short plain sentence, no invented etymology: if unsure say "Meaning uncertain"), `style_tags` (values from the list below), `syllables`, `popularity` (1 to 100), `blurb` (one friendly line, max 90 characters), `is_starter` (about 30 names spread across genders, origins and styles).
 Origins: English, Irish, Scottish, Welsh, French, Spanish, Italian, German, Scandinavian, Portuguese, Greek, Latin, Hebrew, Arabic, Indian, Japanese, African, Slavic, Celtic, Other.

@@ -1,0 +1,79 @@
+amalie|g|Ge,Sk|el,so|3|Graceful and hardworking, a Danish and Norwegian favourite.
+anette|g|Fr,Sk|el,so|2|Gentle and graceful with a small, neat charm.
+arne|b|Ge,Sk|vi,st|2|Eagle-strong and old-fashioned, a Nordic classic.
+ase|g|Sk|vi,so|2|Old Norse and gentle, a proud Norwegian name.|Åse
+aslaug|g|Sk|my,vi|2|A Norse heroine's name, rare and strong.
+bente|g|Ge,Sk|vi,so|2|Blessed and warm, a Nordic classic.
+berit|g|Sk,Ge|vi,so|2|Bright and strong with an old Nordic charm.
+bjorg|g|Sk|vi,st|1|Old Norse and sturdy, a rare Norwegian gem.|Bjørg
+borghild|g|Sk|vi,st|2|Fortress and battle, a proud old Nordic name.
+einar|b|Sk|vi,st|2|Lone warrior, with an old Norse ring.
+else|g|Sk,He|vi,sh|2|Short and old-fashioned, a Nordic classic.
+erling|b|Sk|vi,st|2|Strong and noble with a Viking heritage.
+espen|b|Sk,Ge|so,st|2|Calm and strong with a Nordic charm.
+frode|b|Sk|vi,so|2|Wise and gentle, an old Norse favourite.
+geir|b|Sk|vi,st|1|Spear-strong and short, a Norwegian classic.
+gerd|g|Sk,Ge|vi,st|1|Short and sturdy with a Norse goddess's name.
+grethe|g|Gr,Sk|vi,el|2|Pearl-bright and gentle with a Nordic spelling.
+gudrun|g|Sk|my,st|2|Strong and storied, a Norse saga heroine.
+gunnar|b|Sk|st,vi|2|Bold and battle-ready with a Viking heritage.
+hakon|b|Sk|ro,vi|2|High-born and kingly, a Norwegian royal name.|Håkon
+hans|b|Ge,Sk|cl,sh|1|Short and steady, a classic across northern Europe.
+harald|b|Sk,Ge|ro,vi|2|Ruler of the army, a Norwegian king's name.
+hege|g|Sk|vi,sh|2|Short and gentle, a Norwegian favourite.
+helene|g|Gr,Fr|cl,el|2|Bright and graceful, a timeless classic.
+helga|g|Sk,Ge|vi,so|2|Blessed and holy, an old Nordic name.
+henrik|b|Ge,Sk|cl,st|2|Ruler of the home, a Nordic favourite.
+hilde|g|Ge,Sk|vi,st|2|Battle-brave and gentle, a Norwegian classic.
+iben|g|Sk|so,sh|2|Soft and short, a Danish favourite.
+inga|g|Sk|vi,so|2|Gentle and old-fashioned with a Nordic charm.
+ingeborg|g|Sk|vi,st|3|Strong and warm with an old Nordic ring.
+inger|g|Sk|vi,so|2|Gentle and quiet, a Norwegian classic.
+joakim|b|He,Sk|cl,so|3|Friendly and bright, a Nordic favourite.
+johannes|b|He,Ge|cl,bi|3|Gracious and warm, a European classic.
+kare|b|Sk|vi,sh|2|Curly-haired and calm, a Norwegian favourite.|Kåre
+karen|g|Gr,Sk|cl,so|2|Pure and gentle, a Danish and Norwegian classic.
+kari|g|Gr,Sk|vi,sh|2|Short and friendly, a Norwegian favourite.
+karoline|g|Ge,Sk|cl,el|3|Free and graceful, a Nordic spelling.
+katrine|g|Gr,Sk|cl,el|3|Pure and graceful with a Nordic charm.
+kjell|b|Sk|vi,st|1|Short and sturdy with an old Norse feel.
+knut|b|Sk|vi,st|1|Short and strong, a Norwegian royal classic.
+kristin|g|Gr,Sk|cl,so|2|Gentle and classic, a Nordic favourite.
+kristine|g|Gr,Sk|cl,so|2|Gentle and graceful with a Nordic spelling.
+kristoffer|b|Gr,Sk|cl,so|3|Kind and strong, a Norwegian favourite.
+lars|b|La,Sk|cl,sh|1|Short, warm and well loved across the north.
+lene|g|Gr,Sk|so,sh|2|Short and light, a Nordic favourite.
+line|g|Sk,Fr|so,sh|2|Short and soft, a Norwegian favourite.
+malin|g|He,Sk|so,sh|2|Gentle and bright, a Swedish and Norwegian favourite.
+margit|g|Gr,Sk|vi,so|2|Pearl-bright and gentle, a Nordic classic.
+marianne|g|He,Fr|cl,el|3|Graceful and kind, a timeless classic.
+marit|g|Gr,Sk|vi,so|2|Pearl-bright and gentle, a Norwegian classic.
+marius|b|La,Sk|cl,so|3|Friendly and bright, a Norwegian favourite.
+mona|g|Ir,Gr|so,sh|2|Short and gentle, a quiet classic.
+morten|b|La,Sk|cl,so|2|Friendly and steady, a Danish and Norwegian favourite.
+odd|b|Sk|vi,sh|1|Short and old Norse, meaning the point of a spear.
+olaf|b|Sk|vi,ro|2|Ancestor's heir, a Nordic king's name.
+olav|b|Sk|vi,ro|2|Heir of the ancestors, a Norwegian king's name.
+ole|b|Sk|vi,sh|2|Short and cheerful, a Norwegian classic.
+olga|g|Sl,Sk|vi,st|2|Holy and strong with an old Slavic ring.
+oyvind|b|Sk|vi,st|2|Island-bright and strong, a Norwegian classic.|Øyvind
+peder|b|Gr,Sk|vi,cl|2|Steady and old-fashioned, the Norwegian Peter.
+per|b|Gr,Sk|cl,sh|1|Short and steady, a Scandinavian classic.
+ragna|g|Sk|vi,st|2|Counsel and strength, an old Norse name.
+ragnhild|g|Sk|vi,st|2|Battle-wise and strong, a Norse saga name.
+randi|g|Sk|vi,so|2|Shield-bright and gentle, a Norwegian classic.
+rolf|b|Sk,Ge|vi,st|1|Short and strong, a Nordic classic.
+rune|b|Sk|my,st|2|Secret and ancient, a name carved in stone.
+sander|b|Gr,Sk|cl,st|2|Defender and friend, a Norwegian favourite.
+silje|g|La,Sk|vi,so|2|Soft and bright, a Norwegian favourite.
+stian|b|Sk|sh,st|2|Short and strong, a Norwegian favourite.
+stine|g|Gr,Sk|sh,so|2|Short and gentle, a Nordic favourite.
+svein|b|Sk|vi,st|1|Young warrior, a short and sturdy Norse name.
+sverre|b|Sk|vi,ro|2|Wild and kingly, a Norwegian royal name.
+terje|b|Sk|vi,st|2|Thor's strength, an old Norwegian name.
+torill|g|Sk|vi,so|2|Thor's beauty, an old Norwegian name.
+tove|g|Sk|vi,so|2|Gentle and thunder-bright, a Nordic favourite.
+trond|b|Sk|vi,st|1|Growing and sturdy, a Norwegian classic.
+turid|g|Sk|vi,st|2|Thor's beauty, a strong old Norse name.
+vide|b|Sk|so,sh|2|Wide and gentle, a rare Swedish gem.
+wenche|g|Sk|vi,so|2|Light and old-fashioned with a Norwegian charm.
