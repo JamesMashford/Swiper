@@ -1,0 +1,347 @@
+gabriele|n|He,It|so,un|4|Strong and graceful, an Italian name used for boys and girls.
+marley|n|En|pl,un|2|Easygoing and musical with a laid-back groove.
+amari|n|Af|so,un|3|Smooth and warm, an easy name for any child.
+dakota|n|Ot|na,un|3|Friendly and wide-open, named for the plains.
+remington|n|En|st,mo|3|Bold and polished with a surname swagger.
+tatum|n|En|mo,un|2|Cheerful and bright, a cool surname name.
+casey|n|Ir,Ce|pl,un|2|Friendly and easygoing with an Irish spark.
+skyler|n|En,Ge|mo,un|2|Open and breezy with a wide-sky feel.
+lennon|n|Ir,En|mo,li|2|Musical and cool with a poet's edge.
+sutton|n|En|mo,el|2|Smooth and stylish with a surname feel.
+leighton|n|En|mo,so|2|Calm and meadow-fresh with a modern ring.
+armani|n|It|el,mo|3|Sleek and stylish with Italian flair.
+justice|n|La,En|st,mo|2|Fair and bold, a virtue name with presence.
+royal|n|En|ro,st|2|Regal and confident, a name with a crown on.
+reign|n|En|ro,sh|1|Short and commanding, a name with a ruler's air.
+azariah|n|He|bi,lo|4|Helped by God, a gentle and biblical pick.
+ocean|n|En|na,so|2|Wide and calm, a name that sounds like the sea.
+denver|n|En|mo,st|2|Strong and outdoorsy with a mountain-city feel.
+salem|n|Ar,He|so,cl|2|Peaceful and calm, a name of deep tradition.
+nikola|n|Gr,Sl|cl,st|3|Victorious and warm, a Slavic favourite.
+regan|n|Ir,Ce|st,mo|2|Little king with an Irish backbone.
+henley|n|En|mo,el|2|Smooth and riverside-bright with a sporty ring.
+bobbie|n|Ge,En|pl,vi|2|Cheerful and cuddly with a vintage charm.
+sunny|n|En|pl,na|2|Bright and happy, a name like a sunbeam.
+murphy|n|Ir,Ce|pl,st|2|Friendly and sea-bright with an Irish spark.
+bellamy|n|Fr,En|el,li|3|Handsome friend, a charming storybook surname.
+elisha|n|He|bi,so|3|Gentle and graceful with a biblical heritage.
+campbell|n|Sc,Ce|st,mo|2|Confident and crisp with a Highland heritage.
+santana|n|Sp|el,mo|3|Warm and musical with a Latin glow.
+dior|n|Fr|el,sh|1|Chic and short, a stylish French surname.
+nikita|n|Sl,Gr|st,un|3|Victorious and bold with a Slavic and Indian feel.
+ira|n|He,Sl|sh,so|2|Short and watchful, a quiet and old-fashioned pick.
+yael|n|He|so,un|2|Graceful and nimble, a mountain-goat's name.
+ellison|n|En|mo,so|3|Smooth and bright with a surname feel.
+indy|n|En|pl,mo|2|Adventurous and free-spirited with a cool edge.
+shea|n|Ir,Ce|sh,so|1|Short, graceful and quietly lovely.
+austyn|n|En|mo,st|2|Confident and easygoing with a stately root.
+dominique|n|La,Fr|el,so|3|Graceful and French, a name for any child.
+kasey|n|Ir,En|pl,un|2|Friendly and bright, an easy short pick.
+joan|n|He,En|cl,sh|1|Short and steady with a gracious meaning.
+jael|n|He|bi,so|2|Short and graceful with an ibex's agility.
+amiri|n|Ar,Af|ro,so|3|Princely and calm, a name of quiet confidence.
+sol|n|La,Sp|na,sh|1|Short and sunny, the sun itself.
+laken|n|En|na,so|2|Calm and lake-bright with a gentle sound.
+shae|n|Ir,Ce|sh,so|1|Short, soft and gently modern.
+jean|n|He,Fr|cl,sh|1|Short and gracious with a French classic feel.
+dara|n|Ir,He|so,un|2|Oak-strong and gentle with an Irish heart.
+divine|n|La,En|so,el|2|Heavenly and graceful, a name with a glow.
+aven|n|En|mo,so|2|Soft and fresh with a gentle sound.
+marlow|n|En|li,so|2|Calm and literary with a riverside ring.
+kodi|n|En|pl,sh|2|Friendly and bright, a short cheerful pick.
+arlie|n|En|vi,pl|2|Cheery and old-fashioned with a retro twinkle.
+bryn|n|We,Ce|na,sh|1|Short and hill-bright, a Welsh gem.
+ramsey|n|En|st,mo|2|Strong and friendly with a surname feel.
+kaylen|n|En|mo,so|2|Light and modern, easy to say.
+lux|n|La|sh,mo|1|Short and shining, the Latin word for light.
+rain|n|En|na,sh|1|Soft and fresh, a name like a gentle shower.
+blue|n|En|na,sh|1|Cool and calm, a name as wide as the sky.
+yuri|n|Sl,Ja|sh,st|2|Brave and bright, a name loved in several cultures.
+arie|n|He,Ge|sh,so|2|Short, bright and lion-hearted.
+azari|n|Af,He|so,un|3|Helped and gentle, a smooth modern pick.
+shai|n|He|sh,so|1|Short and bright, a gift of a name.
+linden|n|En,Ge|na,so|2|Calm and leafy, a tree-lined pick.
+marlo|n|En|pl,sh|2|Playful and cool with a retro ring.
+reilly|n|Ir,Ce|pl,un|2|Cheerful and bright with an Irish spark.
+jovi|n|La,En|pl,sh|2|Short and sunny, a bright and joyful name.
+samar|n|Ar|so,un|2|Evening talk and good company, a warm name.
+jireh|n|He|bi,so|2|A name of provision and gentle faith.
+rumi|n|Ar,Ja|li,so|2|Poetic and calm with a thoughtful glow.
+loren|n|La,En|so,un|2|Laurel-soft and easy to say.
+ridley|n|En|mo,st|2|Cool and clear with a countryside feel.
+hartley|n|En|vi,na|2|Warm and woodsy with a stag's grace.
+rhylee|n|En|mo,pl|2|Easygoing and cheerful, a modern pick.
+shalom|n|He|so,bi|2|Peace itself, a name of deep tradition.
+akari|n|Ja|so,el|3|Light and bright, a lovely Japanese name.
+wynn|n|We,En|sh,so|1|Fair and blessed, a short Welsh gem.
+clarke|n|En|li,cl|1|Neat and clever with a bookish feel.
+kodie|n|En|pl,sh|2|Friendly and bright, a short cheerful pick.
+renley|n|En|mo,so|2|Smooth and easygoing with a modern surname ring.
+tenzin|n|Ot|so,st|2|Calm and wise, a name of gentle strength.
+elan|n|Fr,He|el,sh|2|Spirited and stylish, a name with some dash.
+jupiter|n|La|my,st|3|Grand and mythic, named for a king of the gods.
+shaya|n|He,In|so,sh|2|Soft and bright, a gentle pick.
+valentine|n|La,En|el,ro|3|Romantic and warm, a name with a heart in it.
+charly|n|Ge,En|pl,sh|2|Cheerful and bright, an easy classic.
+dusty|n|En|pl,vi|2|Cosy and cheerful with an old-west ring.
+lael|n|He|so,sh|2|Short and gentle, a belonging-to-God name.
+adel|n|Ar,Ge|so,sh|2|Fair and noble, a short pick used in many cultures.
+alexi|n|Gr,Sl|st,un|3|Smooth and friendly, a defender's name.
+finlee|n|Sc,Ce|pl,so|2|Fair and friendly with a sunny sound.
+brook|n|En|na,so|1|Gentle and fresh, a stream of a name.
+atley|n|En|mo,so|2|Light and fresh with a meadow ring.
+tayler|n|En|mo,un|2|Easygoing and bright with a tailor's craft.
+ziah|n|He,Ar|so,sh|2|Short and bright with a gentle sound.
+adi|n|In,He|sh,so|2|Short and warm, loved across cultures.
+an|n|Ot|sh,so|1|Tiny and peaceful, a name of one clear sound.
+codi|n|En|pl,sh|2|Friendly and bright, an easy short pick.
+jessy|n|He,En|pl,so|2|Cheerful and bright, a friendly pick.
+evin|n|Ir,Ce|so,sh|2|Light and fair, an easy modern pick.
+hero|n|Gr,En|st,my|2|Bold and brave, a name with a cape on.
+lynden|n|En|na,so|2|Calm and leafy with a tree-lined feel.
+emory|n|Ge,En|so,mo|3|Soft and brave with a surname feel.
+chandler|n|En,Fr|el,mo|2|Bright and clever with a candle-maker's craft.
+baylor|n|En,Fr|mo,st|2|Sturdy and smooth with a surname ring.
+landry|n|Fr,En|mo,st|2|Strong and friendly with a French surname feel.
+jaylin|n|En|mo,so|2|Smooth and breezy, easy to say.
+sevyn|n|En|mo,sh|2|Short and cool, a lucky-number name.
+tru|n|En|sh,mo|1|Short, honest and modern.
+nana|n|Af,En|so,pl|2|Soft and sweet, a name of warmth.
+devyn|n|Ir,Ce|mo,so|2|Poetic and friendly, an easy modern pick.
+camdyn|n|Sc,En|mo,so|2|Urban and stylish with a modern spelling.
+kamdyn|n|Sc,En|mo,so|2|Urban and stylish with a modern spelling.
+carsyn|n|Sc,En|mo,so|2|Smooth and confident with a surname feel.
+ever|n|En|so,sh|2|Short and hopeful, a name that means always.
+ashtyn|n|En|mo,na|2|Smooth and woodsy with an ash-tree root.
+roux|n|Fr|el,sh|1|Warm and golden, a short French surname.
+true|n|En|sh,st|1|Honest and loyal, a simple virtue name.
+gentry|n|En|el,ro|2|Refined and friendly with a country-estate feel.
+brighton|n|En|mo,so|2|Sunny and breezy with a seaside feel.
+merritt|n|En|so,cl|2|Gentle and deserving with a neat surname feel.
+braylin|n|En|mo,so|2|Light and modern, easy to say.
+raleigh|n|En|el,mo|2|Adventurous and stylish with an explorer's air.
+jaidyn|n|En|mo,so|2|Light and easy on the ear.
+amrit|n|In|so,el|2|Nectar of life, a sweet and gentle name.
+denim|n|En|mo,pl|2|Cool and casual with an easy, worn-in feel.
+ayomide|n|Af|so,el|4|A Yoruba name meaning my joy has arrived.
+aiman|n|Ar|so,un|2|Blessed and gentle, a name of deep tradition.
+armoni|n|En|so,el|3|Soft and musical, a smooth modern pick.
+jackie|n|He,En|pl,vi|2|Cheerful and cheeky with a friendly twinkle.
+jadyn|n|He,En|mo,so|2|Light and modern with a gentle sound.
+arrow|n|En|st,mo|2|Straight and quick, a name with a direction.
+codie|n|En|pl,sh|2|Friendly and bright, an easy short pick.
+laine|n|En,Fr|so,sh|1|Soft and short with a gentle sound.
+sehaj|n|In|so,sh|2|Calm and natural, a name of easy peace.
+daylin|n|En|mo,so|2|Light and breezy, a fresh modern pick.
+kylin|n|En,Ir|mo,so|2|Smooth and bright with a mythic ring.
+boe|n|En|sh,pl|1|Tiny and bright, a happy little name.
+britton|n|En|mo,st|2|Strong and smooth with a surname feel.
+celyn|n|We|na,so|2|Holly-bright and gentle, a Welsh name.
+romey|n|En|pl,so|2|Light and friendly, a Roman-sounding pick.
+charleston|n|En|st,lo|3|Stately and sunny with a Southern air.
+gracen|n|En|so,mo|2|Sweet and graceful, a gentle modern pick.
+gurnoor|n|In|so,el|2|A light of the guru, a name of gentle faith.
+rylin|n|En|mo,so|2|Easygoing and soft, a modern pick.
+kylar|n|En|mo,so|2|Light and modern, easy to say.
+yu|n|Ja,Ot|sh,so|1|Tiny and gentle, a short name used in many cultures.
+afnan|n|Ar|so,na|2|Branches in leaf, a soft, leafy name.
+bryar|n|En|na,so|2|Wild and woodsy with a rose-thorn ring.
+camari|n|Af,En|so,el|3|Smooth and warm with a lyrical sound.
+jordin|n|He,En|mo,so|2|Flowing and bright, a modern favourite.
+munachimso|n|Af|so,el|4|An Igbo name meaning God is with me.
+payson|n|En|mo,pl|2|Cheerful and sturdy with a surname feel.
+truth|n|En|st,mo|1|Honest and bold, a name with real weight.
+cypress|n|En,Gr|na,el|2|Tall and evergreen, a tree of a name.
+eastyn|n|En|mo,st|2|Strong and calm with an eastern glow.
+tristyn|n|Ce,En|mo,so|2|Romantic and bright with a storybook twist.
+bay|n|En|na,sh|1|Short and breezy with a seaside feel.
+huntley|n|En|st,mo|2|Sturdy and outdoorsy with a surname feel.
+kamsiyochukwu|n|Af|so,lo|5|An Igbo name meaning let us speak to God.
+larkin|n|Ir,En|pl,na|2|Playful and bright with a lark's cheer.
+rebel|n|En|st,pl|2|Bold and free-spirited, a name with a spark.
+roni|n|He,En|pl,so|2|Short and sunny, a friendly pick.
+harlo|n|En|mo,sh|2|Short and cool with a bright, easy sound.
+lexington|n|En|st,lo|3|Stately and confident with a city-street feel.
+lyrik|n|En|mo,el|2|Musical and poetic, a name with a tune.
+masyn|n|En|mo,st|2|Solid and friendly with a modern spelling.
+daelyn|n|En|mo,so|2|Soft and smooth with a flowing sound.
+abrar|n|Ar|cl,so|2|Righteous and good, a name of deep tradition.
+laiken|n|En|mo,so|2|Light and breezy, an easy modern pick.
+nazareth|n|He|bi,lo|3|Gentle and old-world, named for a town of legend.
+sennen|n|En,Ce|vi,so|2|Rare and Cornish, a quietly lovely pick.
+timber|n|En|na,st|2|Woodsy and strong with a forest feel.
+zi|n|Ot|sh,so|1|Tiny and bright, a short name.
+conley|n|Ir,Ce|mo,pl|2|Cheerful and friendly with an Irish surname feel.
+emari|n|Af,En|so,el|3|Smooth and warm with a lyrical sound.
+jaedyn|n|En|mo,so|2|Light and modern, easy on the ear.
+mykah|n|He,En|mo,so|2|Soft and friendly, a modern spelling.
+teddi|n|Gr,En|pl,so|2|Cuddly and cheerful with a teddy-bear feel.
+yi|n|Ot|sh,so|1|Tiny and gentle, a short name used in several cultures.
+areen|n|Ar|so,sh|2|Soft and calm, a short and lovely name.
+asiah|n|He,Ar|so,el|3|Soft and gracious, a gentle pick.
+chidera|n|Af|so,el|3|An Igbo name meaning what God has written.
+ireoluwa|n|Af|so,lo|5|A Yoruba name meaning God's gift, long and loving.
+itzae|n|Sp,Ot|so,mo|2|Soft and lyrical with a modern look.
+raylin|n|En|mo,so|2|Light and smooth, an easy modern pick.
+ryver|n|En|na,mo|2|Flowing and fresh with a river's calm.
+dakotah|n|Ot|na,un|3|Friendly and open, an alternate spelling of a plains name.
+ellington|n|En|el,mo|3|Smooth and musical with a jazz-age glow.
+joud|n|Ar|so,sh|1|Generous and warm, a short name of giving.
+kirby|n|En|pl,so|2|Cheerful and friendly with a country feel.
+lou|n|Ge,Fr|sh,pl|1|Short, warm and instantly friendly.
+nuri|n|Ar,Ot|so,sh|2|Light-filled and gentle, a name that glows.
+olamide|n|Af|so,el|4|A Yoruba name meaning my wealth has arrived.
+winslow|n|En|vi,li|2|Cosy and distinguished with a vintage ring.
+arwyn|n|We|so,na|2|Fair and gentle with a Welsh heritage.
+elija|n|He|bi,so|3|Soft and gentle, a modern spelling of a biblical classic.
+hani|n|Ar|so,sh|2|Happy and content, a gentle short name.
+kimani|n|Af|so,el|3|Smooth and warm, a Swahili-style favourite.
+mecca|n|Ar|el,mo|2|A name with a sense of destination and pride.
+rooney|n|Ir,Ce|pl,st|2|Sporty and cheerful with an Irish spark.
+cameryn|n|Sc,Ce|mo,so|3|Smooth and friendly with a Highland link.
+dru|n|En|sh,mo|1|Short and sharp, a cool modern pick.
+harbor|n|En|na,so|2|Safe and calm, a seaside name for a shelter.
+hudsyn|n|En|mo,st|2|Adventurous and modern with a river feel.
+ifeoluwa|n|Af|so,lo|5|A Yoruba name meaning God's love.
+iremide|n|Af|so,el|4|A Yoruba name meaning my goodness has arrived.
+kamani|n|Af,En|so,el|3|Smooth and warm with a lyrical sound.
+lakota|n|Ot|na,st|3|Friendly and bold, named for the plains peoples.
+loxley|n|En|li,pl|2|Playful and storybook-bright with a woodland-hero air.
+oreoluwa|n|Af|so,lo|5|A Yoruba name meaning God's gift, long and loving.
+anmol|n|In|so,el|2|Priceless and precious, loved across India.
+crimson|n|En|el,st|2|Bold and rich, a deep-red name.
+derin|n|Ot,Ar|so,sh|2|Deep and calm, a thoughtful short name.
+halen|n|En|mo,so|2|Soft and breezy with a gentle sound.
+halston|n|En|el,mo|2|Smooth and stylish with a surname swagger.
+inioluwa|n|Af|so,lo|5|A Yoruba name meaning God's inheritance.
+koi|n|Ja|na,sh|1|Short and bright, named for a lucky fish.
+kolbie|n|En|mo,pl|2|Friendly and breezy, easy on the ear.
+layken|n|En|mo,so|2|Calm and lake-bright with a gentle sound.
+aly|n|Ar,En|sh,so|2|Short and friendly, a bright pick.
+amarii|n|Af,En|so,el|3|Smooth and warm with a lyrical sound.
+mayan|n|Ot|so,na|2|Gentle and flowing, a name with water in it.
+rhythm|n|Gr,En|pl,mo|2|Musical and playful, a name with a beat.
+aaryn|n|He,En|so,mo|2|Calm and strong, a modern spelling.
+adair|n|Sc,Ce|st,el|2|Noble and sturdy with a Scottish ring.
+amine|n|Ar|so,sh|2|Trustworthy and gentle, a name of deep tradition.
+atlee|n|En|mo,so|2|Light and fresh with a meadow ring.
+graycen|n|En|mo,so|2|Soft and calm with a smoky tone.
+ilhan|n|Ar,Ot|ro,so|2|Inspiring and calm, a name of quiet strength.
+jayme|n|He,Fr|so,un|2|Soft and friendly, an easy classic.
+kendell|n|En|mo,so|2|Easygoing and cool with a valley feel.
+kree|n|En|sh,mo|1|Short and sharp, a bright modern pick.
+shaye|n|Ir,Ce|sh,so|1|Short and soft, a gently modern pick.
+alin|n|Ot,Ar|so,sh|2|Gentle and short, a soft name.
+beren|n|En,Ce|li,st|2|Brave and storybook-bold with a legend behind it.
+callaway|n|En|mo,st|3|Bold and cheerful with a surname feel.
+golden|n|En|el,mo|2|Warm and bright, a name with a glow.
+jaskirat|n|In|st,el|3|A name of praise, loved across India.
+kameryn|n|Sc,Ce|mo,so|3|Smooth and friendly with a Highland link.
+kiari|n|Ot|so,el|3|Soft and lyrical with a bright sound.
+pavan|n|In|na,so|2|Fresh as the breeze, a gentle name.
+amaree|n|Af,En|so,el|3|Smooth and warm with a lyrical sound.
+boluwatife|n|Af|so,lo|5|A Yoruba name meaning as God wills, long and loving.
+elham|n|Ar|so,el|2|Inspiration itself, a thoughtful name.
+gurkirat|n|In|so,st|3|A name of praise, loved across India.
+maysen|n|En|mo,st|2|Solid and friendly with a modern spelling.
+phoenyx|n|Gr,En|my,mo|2|Fiery and reborn, a mythic bird with a modern spelling.
+tory|n|En|sh,pl|2|Short, sparky and easygoing.
+abeer|n|Ar|so,el|2|Fragrant and sweet, a name of deep tradition.
+anh|n|Ot|sh,so|1|Bright and short, a name loved in Vietnam.
+auguste|n|La,Fr|ro,el|2|Majestic and stylish with a French polish.
+braylyn|n|En|mo,so|2|Light and modern, easy to say.
+imari|n|Af,Ja|so,el|3|Smooth and warm, a name with a lyrical sound.
+jalyn|n|En|mo,so|2|Smooth and breezy with a modern sound.
+jamie-lee|n|He,En|pl,so|3|Cheerful and bright, a friendly double name.|Jamie-Lee
+jess|n|He,En|sh,pl|1|Short, bright and friendly.
+kimi|n|Ja,En|sh,so|2|Short and sweet, a name used in several cultures.
+lenni|n|Ge,En|pl,sh|2|Cheerful and cuddly with a pocket-sized charm.
+lennix|n|En|mo,st|2|Cool and confident with a Scottish heritage.
+rei|n|Ja|sh,so|1|Short and graceful, a lovely Japanese name.
+shilo|n|He|so,un|2|Peaceful and calm, a gentle pick.
+temiloluwa|n|Af|so,lo|5|A Yoruba name meaning God is mine, long and loving.
+anashe|n|Af|so,el|3|A Shona name of gentle grace.
+audie|n|En|vi,pl|2|Cheery and old-fashioned with a retro charm.
+harkirat|n|In|so,st|3|A name of praise, loved across India.
+oluwatoni|n|Af|so,lo|4|A Yoruba name meaning God owns, long and loving.
+paxtyn|n|En|mo,so|2|Peaceful and cool with a surname feel.
+sammie|n|He,En|pl,so|2|Cheerful and friendly with a pocket-sized charm.
+teagen|n|Ir,Ce|mo,so|2|Easygoing and bright with an Irish lilt.
+tinashe|n|Af|so,el|3|A Shona name meaning God is with us.
+wrigley|n|En|pl,mo|2|Cheerful and bright with a surname feel.
+airam|n|Sp,Ot|so,el|2|Soft and lyrical, a rare pick.
+desi|n|Sp,En|pl,sh|2|Short, sparky and friendly.
+dylann|n|We,Ce|so,mo|2|Calm and sea-bright with a Welsh heritage.
+evyn|n|Ir,Ce|so,sh|2|Light and fair, an easy modern pick.
+ikram|n|Ar|so,el|2|Honour and generosity, a name of deep tradition.
+jensyn|n|En,Sk|mo,so|2|Cool and smooth with a Nordic backbone.
+kashmere|n|En,In|el,so|2|Soft and luxurious with a mountain feel.
+kelby|n|En|mo,pl|2|Friendly and breezy with a countryside feel.
+kemper|n|En,Ge|mo,st|2|Strong and bold with a surname feel.
+mankirat|n|In|so,st|3|A name of praise, loved across India.
+quincey|n|En,Fr|el,pl|2|Cheerful and old-fashioned with a Boston-bright feel.
+rayn|n|En|na,sh|1|Cool and fresh, a short, rain-soft name.
+sri|n|In|ro,sh|1|Short and revered, a name of honour.
+zhi|n|Ot|so,sh|1|Short and wise, a gentle name.
+aimen|n|Ar|so,sh|2|Blessed and gentle, a name of deep tradition.
+andersen|n|Sk,En|li,st|3|Storybook-warm and Nordic with a fairy-tale ring.
+anhad|n|In|so,el|2|Boundless and calm, a name of quiet music.
+asani|n|Af|so,el|3|Smooth and warm with a lyrical sound.
+bhavya|n|In|el,so|2|Grand and graceful, loved across India.
+bora|n|Ot|na,sh|2|Short and breezy, named for a strong wind.
+carlin|n|Ir,Ce|pl,so|2|Cheerful and friendly with an Irish ring.
+cashmere|n|En,In|el,so|2|Soft and luxurious, a name as cosy as wool.
+declyn|n|Ir,Ce|mo,so|2|Soft and strong with an Irish heart.
+drue|n|En|sh,mo|1|Short and sharp, a cool modern pick.
+hannan|n|Ar|so,sh|2|Compassionate and tender, a name of deep tradition.
+kehinde|n|Af|so,el|3|A Yoruba name for the second-born of twins.
+kosisochukwu|n|Af|so,lo|5|An Igbo name meaning as God wills.
+namari|n|Af|so,el|3|Smooth and warm with a lyrical sound.
+peniel|n|He|bi,so|3|Face of God, a soft and biblical name.
+prestyn|n|En|mo,st|2|Polished and confident with a surname feel.
+ryen|n|En|mo,sh|2|Short and easygoing, a modern spelling.
+seneca|n|La|li,el|3|Wise and thoughtful with a Roman philosopher's air.
+sukhman|n|In|so,sh|2|A peaceful mind, a name of calm.
+talyn|n|En|mo,so|2|Soft and bright, a gentle modern pick.
+teigen|n|Ir,Ce|mo,so|2|Easygoing and bright with an Irish lilt.
+ayomikun|n|Af|so,el|4|A Yoruba name meaning my joy is full.
+mansa|n|Af|ro,sh|2|Kingly and short, a ruler's title as a name.
+rahil|n|Ar,In|so,sh|2|Traveller and companion, a gentle name.
+farren|n|En,Ir|mo,pl|2|Adventurous and friendly with a wanderer's air.
+renn|n|En|sh,mo|1|Short, sharp and modern.
+saran|n|In,Ar|so,sh|2|A shelter and refuge, a gentle short name.
+taiwo|n|Af|so,sh|2|A Yoruba name for the first-born of twins.
+damilola|n|Af|so,el|4|A Yoruba name meaning God has made me rich.
+elim|n|He|bi,sh|2|Short and soft, a biblical oasis of a name.
+matty|n|He,En|pl,so|2|Cheerful and cuddly with a pocket-sized charm.
+prabhjot|n|In|so,st|2|The light of God, a name of gentle faith.
+roo|n|En|pl,sh|1|Tiny, bouncy and full of play.
+chiziterem|n|Af|so,lo|4|An Igbo name meaning God lead me.
+elya|n|He,Sl|so,sh|2|Short and bright, a Slavic-Hebrew gem.
+indra|n|In|my,st|2|Mighty and mythic, a god of storms.
+iram|n|Ar|so,sh|2|Gentle and beautiful with a garden-bright feel.
+jing|n|Ot|so,sh|1|Short and clear, a name loved in several cultures.
+jory|n|En,Ce|na,pl|2|Cheerful and countryside-bright with a Cornish feel.
+nima|n|Ar,Ot|so,sh|2|Soft and kind, a gentle short pick.
+temitope|n|Af|so,lo|4|A Yoruba name meaning mine is worthy of thanks.
+toluwanimi|n|Af|so,lo|5|A Yoruba name meaning God owns me, long and loving.
+han|n|Ot,Ge|sh,so|1|Short and bright, used in many cultures.
+isher|n|In|so,el|2|Divine and calm, a name of gentle faith.
+liyan|n|Ar,Ot|so,sh|2|Soft and gentle, an easy short pick.
+nihan|n|Ar,Ot|so,sh|2|Hidden treasure, a soft and quiet name.
+oluwatise|n|Af|so,lo|5|A Yoruba name meaning God did it, long and loving.
+reyhan|n|Ar,Ot|na,so|2|Sweet basil and fresh air, a fragrant name.
+tifeoluwa|n|Af|so,lo|5|A Yoruba name meaning God's own love.
+yaqeen|n|Ar|so,st|2|Certainty and faith, a firm and gentle name.
+chi|n|Af,Ot|sh,so|1|Short and bright, a name loved in several cultures.
+chikamso|n|Af|so,el|3|An Igbo name meaning God is with me.
+demilade|n|Af|so,el|4|A Yoruba name meaning the crown is mine.
+erioluwa|n|Af|so,lo|5|A Yoruba name meaning God's testimony.
+harvi|n|In,En|pl,sh|2|Short and cheerful, a friendly pick.
+ifechukwu|n|Af|so,lo|4|An Igbo name meaning God's love.
+ilia|n|Gr,Sl|so,sh|3|Soft and bright, a Slavic-Greek favourite.
+jazz|n|En|pl,mo|1|Musical and cool, a name with a swing.
+prabhnoor|n|In|so,el|2|The light of God, a name of gentle faith.
+rhiley|n|En|mo,pl|2|Easygoing and cheerful, a modern pick.
+shan|n|Ot,Ce|sh,so|1|Short and bright, a name from several traditions.
+sina|n|Ar,Sk|so,sh|2|Soft and short, a gentle pick.

@@ -49,7 +49,7 @@ Scandinavia is a per-million average over the three countries; the approximate y
 
 ## What is tagged so far
 
-Only tagged names are inserted. At the time of this PR: 945 boys and 949 girls are tagged, so the default deck for one gender (all origins) has more than 1,000 names for boys (1,060) and for girls (1,059), counting the starters. Every Norwegian name from the history files is tagged. **No neutral names are tagged yet** (the neutral deck still holds only the 80 starters). 2,997 candidates are untagged (see `next-batch.mjs`).
+Only tagged names are inserted. At the time of this PR: 945 boys, 949 girls and 347 neutral names are tagged, so after import the table holds 1,060 boys, 1,059 girls and 427 neutral names (starters included). Every Norwegian name from the Norway files is tagged. 2,650 candidates are untagged: mostly rarer UK and US names below the most widespread ones (see `next-batch.mjs`), and some word-names left out on purpose (baby, unknown, amen, praise and similar). Yoruba and Igbo names that are longer than five syllables are left out because the app's syllable range stops at five.
 
 ## Attribution
 
