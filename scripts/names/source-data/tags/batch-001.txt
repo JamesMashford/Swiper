@@ -1,0 +1,242 @@
+lucas|b|La,Pt|cl,so|2|Light and friendly, a modern favourite across many countries.
+antonio|b|La,It|cl,el|4|Warm and romantic, with Toni or Tonio for every day.
+nicolas|b|Gr,Fr|cl,el|3|Smooth and sophisticated with a French accent.
+elias|b|He,Gr|bi,cl|3|Gentle and old-fashioned, with a lovely flowing sound.
+alfred|b|En,Ge|vi,li|2|Cosy and vintage, with Alfie as the perfect pet name.
+vincent|b|La,Fr|cl,el|2|Artistic and kind, with a creative spirit.
+theo|b|Gr|sh,so|2|Short, sweet and gently trendy.
+elliot|b|En,He|so,li|3|Soft and thoughtful with a bookish charm.
+emil|b|Ge,Sk|cl,so|2|A tidy, gentle name beloved across Scandinavia.
+leon|b|Gr,Ge|sh,st|2|Brave and bright, short enough to say in a heartbeat.
+august|b|La,Ge|ro,vi|2|Stately and sunny, a summery name with presence.
+anton|b|La,Sk|cl,sh|2|Crisp and confident with a European feel.
+jose|b|Sp,He|cl,bi|2|A warm, widely loved classic of the Spanish-speaking world.|José
+otto|b|Ge,Sk|vi,pl|2|Round, jolly and impossible not to smile at.
+mohamed|b|Ar|cl,st|3|A name of deep tradition, loved around the world.
+casper|b|Ot|pl,so|2|Friendly and a little magical.
+alvin|b|Ge,En|vi,pl|2|Cheerful and old-fashioned with a bouncy sound.
+walter|b|Ge,En|vi,st|2|Sturdy and dependable with a grandfatherly charm.
+carl|b|Ge,Sk|cl,sh|1|Short and solid, a no-nonsense classic.
+frank|b|Ge,En|cl,st|1|Open and straightforward, easy to love.
+colin|b|Ir,Sc|cl,so|2|Friendly and unfussy with a gentle charm.
+kevin|b|Ir,Ce|mo,so|2|Easygoing and approachable.
+aron|b|He|bi,sh|2|A compact, calm take on a biblical classic.
+jonathan|b|He|bi,cl|3|Kind and thoughtful, with Jon or Jonny close by.
+carlos|b|Sp,Pt|cl,st|2|Warm, lively and widely loved.
+joel|b|He|bi,sh|2|Upbeat and easygoing with a strong, simple sound.
+david|b|He|bi,cl|2|A timeless favourite, steady and kind.
+simon|b|He|bi,cl|2|Thoughtful and gentle, a quiet classic.
+pedro|b|Sp,Pt|cl,st|2|Rock-solid and friendly, a favourite across Iberia and Brazil.
+bruno|b|Ge,It|st,cl|2|Warm and dependable, like a friendly bear.
+francisco|b|La,Sp|cl,el|3|Gentle and musical with a long, flowing sound.
+john|b|He,En|cl,bi|1|The timeless one, plain, strong and easy to trust.
+ali|b|Ar|sh,st|2|Short, noble and used in many cultures.
+kian|b|Ir,Ce|mo,sh|2|Fresh, bright and easy on the ear.
+louie|b|Ge,Fr|pl,vi|2|Cheerful and cuddly with a touch of royalty.
+maximilian|b|La,Ge|ro,lo|4|Grand and impressive, with Max or Milo for every day.
+rodrigo|b|Ge,Sp|st,cl|3|Bold and romantic with a rolling sound.
+mohammed|b|Ar|cl,st|3|A name of great tradition, cherished worldwide.
+tiago|b|Pt,He|mo,so|2|Light and lively, a Portuguese favourite.
+neo|b|Gr,Ot|mo,sh|2|Short, futuristic and full of promise.
+francesco|b|It,La|cl,el|3|Italian and expressive, with Franco or Checco as pet names.
+leandro|b|Gr,Pt|el,st|3|Smooth and confident with Latin warmth.
+karl|b|Ge,Sk|cl,sh|1|A crisp, no-fuss classic.
+alessandro|b|Gr,It|lo,el|4|Grand and flowing, with Alex or Sandro on hand.
+eddie|b|En|pl,vi|2|Friendly, bouncy and full of mischief.
+lorenzo|b|La,It|el,ro|3|Sunny and Italian, with a Renaissance glow.
+luis|b|Ge,Sp|cl,sh|2|Simple, smooth and well loved.
+jakob|b|He|bi,cl|2|Steady and gentle, a Scandinavian classic.
+eduardo|b|En,Sp|cl,el|4|Warm and elegant, a Latin take on Edward.
+aksel|b|Sk|sh,st|2|Crisp and Nordic with a strong, clean sound.
+anderson|b|En,Sc|mo,st|3|Confident and surname-smart with a modern ring.
+oskar|b|Sk,Ir|st,li|2|Cheerful and bookish with a strong Nordic feel.
+andre|b|Gr,Fr|cl,el|2|Smooth and stylish with a French polish.|André
+bjorn|b|Sk|na,st|1|Strong and natural, a Nordic name with real presence.
+christian|b|Gr,La|cl,so|2|Gentle and classic with a kind feel.
+nicholas|b|Gr,En|cl,so|3|Friendly and traditional, with Nick or Nico close by.
+amir|b|Ar|ro,sh|2|Short, noble and quietly regal.
+thiago|b|Pt,He|mo,st|2|Confident and sporty with a Brazilian beat.
+ibrahim|b|Ar,He|cl,st|3|A name of deep tradition and gentle strength.
+otis|b|Gr,En|vi,pl|2|Soulful and a little jazzy, with vintage cool.
+ricardo|b|Ge,Sp|cl,st|3|Bold and warm, a Latin favourite.
+miguel|b|He,Sp|cl,st|2|Strong and kind with a Latin sparkle.
+fabian|b|La,Ge|el,li|3|Stylish and gentle with a dash of poetry.
+aston|b|En|st,mo|2|Sleek and speedy with a British accent.
+douglas|b|Sc,Ce|cl,st|2|Dark river and strong feel, a Scottish classic.
+luciano|b|La,It|el,so|4|Light-filled and romantic, with a lovely Italian lilt.
+filip|b|Gr,Sl|cl,sh|2|Neat and friendly, a favourite across northern Europe.
+theodor|b|Gr,Ge|cl,ro|3|A grown-up classic with Theo as its easy nickname.
+melvin|b|En,Ir|vi,pl|2|Vintage and cheerful with a friendly ring.
+milton|b|En|vi,li|2|Bookish and gentle with a literary link.
+muhammad|b|Ar|cl,st|3|A name of great tradition, deeply loved worldwide.
+ivar|b|Sk|st,vi|2|Old Norse strength with a short, sharp sound.
+josef|b|He,Ge|cl,bi|2|Kind and traditional with a European feel.
+joao|b|Pt,He|cl,so|2|A beloved Portuguese classic, warm and friendly.|João
+elis|b|We,Sk|so,sh|2|Soft, short and a little unexpected.
+marcos|b|La,Pt|cl,st|2|Strong and sunny with Latin warmth.
+loui|b|Fr,Ge|pl,sh|2|Playful and cuddly, a fresh spin on Louis.
+elvin|b|En,Ge|vi,pl|2|Friendly and fun with a vintage sparkle.
+mateus|b|He,Pt|mo,so|3|Bright and friendly, a Portuguese-speaking favourite.
+felipe|b|Gr,Pt|cl,so|3|Warm, friendly and easy to say in any language.
+gustavo|b|Sk,Sp|st,cl|3|Big-hearted and bold with Gus as a sweet nickname.
+joshua|b|He|bi,cl|3|Friendly and brave, a modern classic.
+ethan|b|He|st,mo|2|Calm and strong with a smooth, modern sound.
+mason|b|En,Fr|st,mo|2|Solid and sturdy, a craftsman's name.
+linus|b|Gr|so,li|2|Gentle and cosy, with a bookish, cuddly feel.
+michael|b|He|bi,cl|2|A timeless angelic classic, strong and kind.
+logan|b|Sc,Ce|st,mo|2|Smooth and sturdy with a Highland feel.
+matthew|b|He|bi,cl|2|Friendly and dependable, with Matt or Matty close by.
+jackson|b|En|st,mo|2|Confident and upbeat, with Jack as a friendly nickname.
+harrison|b|En|cl,st|3|Polished and strong, with Harry as the easy pet name.
+jayden|b|He,En|mo,so|2|Light and modern with a flowing sound.
+anthony|b|La|cl,st|3|Classic and confident, with Tony or Ant as friendly options.
+mattia|b|He,It|el,so|3|Italian and gentle, a lovely twist on Matthew.
+carter|b|En|st,mo|2|Sturdy and confident with a modern surname feel.
+fabio|b|La,It|el,st|3|Smooth and sunny with Italian flair.|Fábio
+wyatt|b|En|st,vi|2|Cowboy-cool and brave with an old-world edge.
+tommy|b|He,En|pl,vi|2|Cheerful, cheeky and endlessly huggable.
+andrew|b|Gr|cl,st|2|Dependable and kind, a classic that never dates.
+riccardo|b|Ge,It|st,el|3|Bold and romantic, the Italian Richard.
+christopher|b|Gr|cl,lo|3|A friendly classic, with Chris or Topher on hand.
+tommaso|b|He,It|cl,so|3|Gentle and warm, a lovely Italian classic.
+zachary|b|He|bi,pl|3|Upbeat and cheerful, with Zach or Zac close by.
+marcelo|b|La,Pt|el,so|3|Sunny and smooth with a warm Latin sound.
+edoardo|b|En,It|cl,el|4|Elegant and gentle, an Italian take on Edward.
+nathan|b|He|bi,so|2|Friendly and calm with a gentle, modern feel.
+jake|b|He,En|sh,pl|1|Breezy and easygoing, short and sweet.
+federico|b|Ge,It|el,ro|4|Princely and warm with a romantic Italian sound.
+ryan|b|Ir,Ce|mo,sh|2|Relaxed and friendly, a modern favourite.
+grayson|b|En|mo,st|2|Sleek and confident with a modern ring.
+isaiah|b|He|bi,cl|3|Thoughtful and strong with a biblical glow.
+charles|b|Ge,Fr|ro,cl|1|Regal and timeless, with Charlie as an easy favourite.
+toby|b|He,En|pl,so|2|Cheeky, cheerful and instantly likeable.
+hudson|b|En|st,mo|2|Adventurous and modern with a river-side feel.
+roman|b|La,Sl|st,cl|2|Confident and classic with an ancient ring.
+asher|b|He|bi,so|2|Happy and gentle with a lovely biblical glow.
+jaxon|b|En|mo,st|2|Edgy and energetic with a modern twist.
+josiah|b|He|bi,cl|3|Warm and earnest, with Joe or Jos close by.
+landon|b|En|mo,st|2|Smooth and sturdy with a landscape feel.
+aaron|b|He|bi,cl|2|Calm and kind, a steady biblical classic.
+giuseppe|b|He,It|cl,lo|3|Warm and traditional, with Beppe as an Italian pet name.
+eli|b|He|bi,sh|2|Short, sweet and lovably easygoing.
+hunter|b|En|na,st|2|Outdoorsy and bold with a woodland feel.
+cameron|b|Sc,Ce|cl,so|3|Smooth and friendly with a Highland link.
+matheo|b|He,Sp|mo,so|3|Bright and warm, a fresh take on Matthew.
+lincoln|b|En|st,li|2|Honest and steady with a thoughtful ring.
+ronnie|b|Ge,En|pl,vi|2|Cheery and chatty, full of vintage charm.
+angel|b|Gr,Sp|so,el|2|Gentle and heartfelt with a tender sound.
+jeremiah|b|He|bi,lo|4|Deep and thoughtful, with Jem or Jerry as a nickname.
+tyler|b|En|mo,st|2|Easygoing and sporty with a clean sound.
+fernando|b|Ge,Sp|cl,st|3|Adventurous and warm with a rolling sound.
+mohammad|b|Ar|cl,st|3|A name of great tradition, loved all over the world.
+robert|b|Ge,En|cl,st|2|A timeless favourite with Robbie, Bobby and Rob to choose from.
+harley|b|En|pl,mo|2|Fun and free-spirited with a rock-and-roll edge.
+frederick|b|Ge,En|cl,ro|3|Stately and warm, with Freddie as a sweet pet name.
+harvey|b|Ge,En|vi,pl|2|Friendly and bouncy with an old-school charm.
+cooper|b|En|mo,pl|2|Cheerful and sturdy with a craftsman's heritage.
+colton|b|En|mo,st|2|Smooth and confident with a surname feel.
+nolan|b|Ir,Ce|mo,so|2|Calm and smooth with an easy Irish charm.
+konrad|b|Ge|cl,st|2|Brave and bold with a German backbone.
+bobby|b|Ge,En|pl,vi|2|Cheerful and cuddly with plenty of personality.
+austin|b|La,En|mo,st|2|Confident and easygoing with a stately root.
+jenson|b|En,Sk|mo,st|2|Quick and cool with a sporty feel.
+ian|b|He,Sc|sh,cl|2|Short, steady and unfussy.
+evan|b|We,He|sh,so|2|Friendly and compact with a soft Welsh feel.
+lewis|b|Ge,En|cl,so|2|Friendly and smooth, a modest classic.
+stanley|b|En|vi,pl|2|Cheerful and cosy with a playful vintage vibe.
+brayden|b|Ir,En|mo,so|2|Light, modern and easy to say.
+dominic|b|La|cl,st|3|Warm and sturdy with Dom or Nico as friendly choices.
+miles|b|La,En|so,cl|1|Smooth, cool and always on the move.
+ted|b|En,Gr|sh,vi|1|Short, snug and wonderfully old-fashioned.
+jace|b|En|sh,mo|1|Crisp and trendy with a bright sound.
+maverick|b|En|mo,st|3|Bold, independent and full of adventure.
+sonny|b|En|pl,vi|2|Sunny and sweet, a joyful nickname name.
+xavier|b|Ar,Sp|st,el|3|Bright and bold with a distinctive sparkle.
+gavin|b|We,Sc|cl,so|2|Easygoing and friendly with a Welsh heritage.
+carson|b|Sc,En|mo,st|2|Smooth and confident with a surname feel.
+ollie|b|En,Ge|pl,so|2|Sweet, sunny and instantly lovable.
+ezekiel|b|He|bi,lo|3|Bold and distinctive with Zeke as an easy nickname.
+elliott|b|En,He|so,li|3|Gentle and thoughtful with a literary feel.
+chase|b|En,Fr|sh,st|1|Active and upbeat, short and quick.
+jaxson|b|En|mo,st|2|Lively and modern with a snappy sound.
+ayden|b|Ir,Ce|mo,so|2|Light and breezy with a fiery root.
+dexter|b|La,En|el,pl|2|Clever and cool with a playful side.
+wesley|b|En|cl,so|2|Friendly and gentle, easy to like.
+kayden|b|Ir,En|mo,so|2|Light and modern, easy on the ear.
+brandon|b|En|mo,st|2|Easygoing and popular with a strong, clear sound.
+elmer|b|En,Ge|vi,pl|2|A snug, quirky vintage pick.
+bentley|b|En|mo,el|2|Smooth and stylish with a touch of luxury.
+nathaniel|b|He|bi,lo|4|Thoughtful and kind, with Nate or Nat as nicknames.
+greyson|b|En|mo,so|2|Cool and calm with a smoky tone.
+damian|b|Gr|st,el|3|Strong and serious with a quiet charm.
+bryson|b|Ce,En|mo,st|2|Smooth and sturdy with a modern ring.
+ryder|b|En|mo,st|2|Adventurous and free, always on the move.
+everett|b|Ge,En|vi,cl|3|Warm and distinguished with a vintage glow.
+sawyer|b|En|na,mo|2|Outdoorsy and hands-on, a woodland trade name.
+justin|b|La|cl,so|2|Fair-minded and friendly, an easygoing classic.
+jameson|b|En,Sc|mo,st|3|Smooth and polished with James as its root.
+ralph|b|Ge,En|vi,li|1|Old-fashioned and warm, a quiet classic.
+juan|b|He,Sp|cl,sh|1|Short, warm and widely loved in Spanish-speaking lands.
+cole|b|En,Ir|sh,st|1|Short, cool and effortlessly modern.
+emmett|b|Ge,En|vi,so|2|Cosy and kind with a vintage hug.
+brody|b|Sc,Ce|mo,pl|2|Sporty and easygoing with a cheerful sound.
+billy|b|Ge,En|pl,vi|2|Cheerful and cheeky with a vintage heart.
+cody|b|Ir,En|mo,pl|2|Friendly and bright, a laid-back pick.
+maxwell|b|Sc,En|el,st|2|Smooth and polished, with Max as an easy nickname.
+patrick|b|La,Ir|cl,st|2|Friendly and noble, a proud Irish classic.
+brooks|b|En|na,mo|1|Gentle and natural with the sound of water.
+braxton|b|En|mo,st|2|Bold and modern with a strong sound.
+jonah|b|He|bi,so|2|Calm and gentle with a seafaring tale.
+pietro|b|La,It|cl,st|3|Solid and warm, the Italian Peter.
+beau|b|Fr|el,sh|1|Handsome and charming, short and sweet.
+gael|b|Ce,Sp|sh,so|2|Breezy and bright with a Celtic root.
+ivan|b|Sl,He|cl,st|2|Straightforward and warm, a Slavic classic.
+ashton|b|En|mo,so|2|Smooth and polished with a surname feel.
+ayaan|b|Ar,In|mo,so|3|Bright and cheerful, loved across several cultures.
+musa|b|Ar|cl,so|2|Gentle and strong, a name of deep tradition.
+kingston|b|En|ro,mo|2|Regal and cool with a musical swagger.
+camden|b|Sc,En|mo,so|2|Urban and stylish with a London feel.
+hayden|b|En|mo,so|2|Light and easy with a gentle sound.
+seth|b|He|bi,sh|1|Short, steady and quietly strong.
+myles|b|La,En|cl,so|1|Smooth and warm with an old-world touch.
+kaiden|b|En|mo,so|2|Light and modern with a flowing sound.
+jayce|b|En|mo,sh|1|Bright and snappy with a trendy ring.
+calvin|b|La,Fr|cl,li|2|Clever and kind with a bookish heart.
+eric|b|Sk,Ge|cl,st|2|Strong and steady with a Viking heritage.
+malachi|b|He|bi,el|3|Gentle and gracious with a biblical glow.
+ruben|b|He|bi,cl|2|Steady and warm, a friendly classic.
+joey|b|He|pl,so|2|Cheerful and cuddly, a smile in a name.
+ryker|b|En,Ge|mo,st|2|Bold and modern with an edgy ring.
+timothy|b|Gr|cl,so|3|Gentle and kind, with Tim or Timmy as friendly choices.
+emmanuel|b|He|bi,lo|4|Warm and hopeful with a deeply traditional feel.
+maddox|b|We,En|mo,st|2|Bold and lively with a modern edge.
+alan|b|Ce,Ir|cl,so|2|Easygoing and friendly, a quiet classic.
+richard|b|Ge,En|cl,ro|2|Brave and dependable with Rich, Ricky and Dickon on hand.
+bryce|b|Sc,Ce|mo,sh|1|Crisp and cool with a modern ring.
+davi|b|He,Pt|mo,so|2|A bright Brazilian favourite, warm and friendly.
+abel|b|He|bi,vi|2|Gentle and thoughtful with a timeless feel.
+alejandro|b|Gr,Sp|lo,el|4|Grand and flowing with Alex or Ale on hand.
+steven|b|Gr,En|cl,so|2|Friendly and dependable, a classic crowd-pleaser.
+abraham|b|He|bi,cl|3|Wise and rooted with Abe as a sweet pet name.
+yahya|b|Ar|cl,so|2|Gentle and bright, a name of deep tradition.
+dean|b|En|sh,cl|1|Easygoing and cool with a classic feel.
+kaleb|b|He|bi,st|2|Bold and loyal with a modern spelling.
+aidan|b|Ir,Ce|so,mo|2|Fiery and friendly with an Irish glow.
+syed|b|Ar|ro,sh|2|Respected and noble, a name of honour.
+preston|b|En|cl,st|2|Polished and confident with a surname feel.
+jeremy|b|He|cl,so|3|Friendly and easygoing with a gentle touch.
+abdullah|b|Ar|cl,st|3|A name of deep tradition and gentle faith.
+jax|b|En|sh,mo|1|Short, snappy and super cool.
+zayden|b|Ar,En|mo,so|2|Bright and modern with a flowing sound.
+caden|b|Ir,En|mo,so|2|Light and easy to say, a friendly modern pick.
+adriel|b|He|so,el|3|Gentle and graceful with a soft, lyrical sound.
+king|b|En|ro,sh|1|Short and regal, a big statement name.
+bryan|b|Ir,Ce|cl,st|2|Strong and steady, with Bry as a friendly short form.
+xander|b|Gr|st,mo|2|Bold and breezy with a cool edge.
+archer|b|En|st,na|2|Sharp-eyed and adventurous with a woodland feel.
+rocco|b|Ge,It|st,pl|2|Cheeky, bold and full of Italian swagger.
+kaden|b|En|mo,so|2|Light and modern, easy to say.
+spencer|b|En|cl,st|2|Friendly and well-mannered with a surname feel.
+peter|b|Gr,He|cl,bi|2|Steady and kind, a rock-solid favourite.
+judah|b|He|bi,so|2|Gentle and strong with a biblical heritage.
+bradley|b|En|cl,so|2|Easygoing and friendly with a rural feel.
