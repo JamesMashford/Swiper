@@ -6,16 +6,17 @@ Adds names and per-market popularity from public statistics. Nothing here has be
 
 ```
 node scripts/names/clean-norway-history.mjs <girls.csv> <boys.csv>   # once: writes source-data/norway-top10-history.csv
+node scripts/names/clean-norway-top50.mjs <girls.csv> <boys.csv>     # once: writes source-data/norway-top50-2025.csv
 node scripts/names/fetch-sources.mjs <raw-dir>          # SCB, DST, Italy page, IBGE API
 node scripts/names/build-candidates.mjs --raw <raw-dir> --ssa <dir of yobYYYY.txt> \
-     --ons babynames1996to2025.xlsx --norway <csv>      # writes scripts/names/source-data/candidates.json
+     --ons babynames1996to2025.xlsx                     # writes scripts/names/source-data/candidates.json
 node scripts/names/next-batch.mjs --gender girl --n 300 # untagged names, most widespread first
 # write scripts/names/source-data/tags/batch-NNN.txt (format: header of scripts/names/tags.mjs)
 node scripts/names/build-sql.mjs                        # writes supabase/seed/names_import.sql
 node scripts/names/validate-import.mjs                  # must print OK
 ```
 
-The SSA zip and the ONS workbook were supplied by hand (`www.ssa.gov` answers automated clients with 403). The Norway files are the supplied 2025 top-10 CSV (with counts) and the two historical top-10 CSVs (ranks only, cleaned into `scripts/names/source-data/norway-top10-history.csv`: year, gender, rank, name, combined_spellings; capitals become Title Case, the `*` becomes `combined_spellings`); `data.ssb.no` is blocked from the build environment.
+The SSA zip and the ONS workbook were supplied by hand (`www.ssa.gov` answers automated clients with 403). The Norway files are the supplied top-50 CSVs for 2025 (real counts, with a count per spelling; cleaned into `scripts/names/source-data/norway-top50-2025.csv`: gender, rank, group, group_count, spelling, spelling_count) and the two historical top-10 CSVs (ranks only; cleaned into `norway-top10-history.csv`: year, gender, rank, name, combined_spellings; capitals become Title Case, the `*` becomes `combined_spellings`). `data.ssb.no` is blocked from the build environment.
 
 To apply: review `supabase/seed/names_import.sql`, then run it in the Supabase SQL editor after `names_starter.sql`. It is one transaction and safe to run repeatedly. Test locally with `supabase/tests/run_local.sh` (`names_import_test.sql`).
 
@@ -36,11 +37,11 @@ Recorded in `scripts/names/build-candidates.mjs` (`FLOORS`). Popularity is birth
 |---|---|---|---|
 | UK | ONS, England and Wales | 25 / 34 / 8 | 1,549 / 1,516 / 316 |
 | US | SSA | 29 / 38 / 14 | 1,531 / 1,525 / 317 |
-| Scandinavia | SCB top 100 a year, DST top 50, Norway top 10 (2025 counts, plus yearly top 10 since 1880, ranks only) | all | 200 / 217 / 9 |
+| Scandinavia | SCB top 100 a year, DST top 50, Norway top 50 for 2025 (counts) plus yearly top 10 since 1880 (ranks only) | all | 225 / 240 / 8 |
 | Italy | euronamecheck.eu top 30 (ranks, no counts) | all | 27 / 30 / 2 |
 | Brazil | IBGE 2010 census, top 20 per decade and state | all | 64 / 103 / 2 |
 
-**Norway history is rank-only.** ASSUMPTION: for 2011 to 2024 a rank gets the count that the 2025 file shows for that rank (girls 386 down to 308, boys 477 down to 337), so Norway's share of the Scandinavian figure is an estimate. A name that was in Norway's top 10 only before 2011 gets popularity 1. The files do not name their publisher; Norway (SSB) is an inference. Two rare Norwegian names that the 30% rule would call neutral (Åse, Kåre) are fixed to the Norwegian lists' sex (`GENDER_OVERRIDES`).
+**Norway 2025 has real counts; the history before it is rank-only.** Respellings are separate Names (Sofie 336 and Sophie 28), and of a group's spellings only the group name and spellings of at least 20 births are kept. Source quirks handled in `clean-norway-top50.mjs`: Hanna's breakdown names Hannah twice (125 and 49), so the first is taken to be Hanna; Mohammad's breakdown names Muhammed twice (71 and 11), and the second, of unknown spelling, is dropped; Nora and Mathias list 3 births fewer in their spellings than in their group totals (not imported). ASSUMPTION for 2011 to 2024: a rank gets the count that the 2025 file shows for that rank (girls 386 down to 308, boys 477 down to 337), so that part of Norway's figure is an estimate. A name that was in Norway's top 10 only before 2011 gets popularity 1. The files do not name their publisher; Norway (SSB) is an inference. Two rare Norwegian names that the 30% rule would call neutral (Åse, Kåre) are fixed to the Norwegian lists' sex (`GENDER_OVERRIDES`).
 
 Scandinavia is a per-million average over the three countries; the approximate yearly births used (SE 110,000, NO 55,000, DK 60,000) are an assumption, not from a source file. Italy's figure is `31 - rank`; Brazil's is census frequency divided by 1,000. Numbers are not comparable across markets.
 
@@ -48,7 +49,7 @@ Scandinavia is a per-million average over the three countries; the approximate y
 
 ## What is tagged so far
 
-Only tagged names are inserted. At the time of this PR: 933 boys and 939 girls are tagged, so the default deck for one gender (all origins) has more than 1,000 names for boys (1,048) and for girls (1,049), counting the starters. Every Norwegian name from the history files is tagged. **No neutral names are tagged yet** (the neutral deck still holds only the 80 starters). 3,000 candidates are untagged (see `next-batch.mjs`).
+Only tagged names are inserted. At the time of this PR: 945 boys and 949 girls are tagged, so the default deck for one gender (all origins) has more than 1,000 names for boys (1,060) and for girls (1,059), counting the starters. Every Norwegian name from the history files is tagged. **No neutral names are tagged yet** (the neutral deck still holds only the 80 starters). 2,997 candidates are untagged (see `next-batch.mjs`).
 
 ## Attribution
 
