@@ -2,7 +2,7 @@
 // Turns the national statistics into scripts/names/source-data/candidates.json (issue #13).
 //
 //   node scripts/names/build-candidates.mjs --raw <dir> --ssa <dir-with-yob-files> \
-//        --ons <babynames1996to2025.xlsx> --norway <csv> [--out scripts/names/source-data/candidates.json]
+//        --ons <babynames1996to2025.xlsx> --norway <2025 top-10 csv> [--norway-history <cleaned csv>] [--out scripts/names/source-data/candidates.json]
 // <dir> holds scb.xlsx, dst-2025.html, italy.html, ibge.json (scripts/names/fetch-sources.mjs).
 //
 // What it does
@@ -34,6 +34,9 @@ export const FLOORS = {
   Brazil: { boy: 1, girl: 1, neutral: 1 },
 }
 const NEUTRAL_SHARE = 0.3
+// Where a rare spelling is common in the US/UK for the other sex, the 30% rule would call a clearly
+// Norwegian name neutral. These follow the sex of the Norwegian lists.
+const GENDER_OVERRIDES = { ase: 'girl', kare: 'boy' }
 const WINDOW = { from: 2011, to: 2025 }
 // Approximate live births per year, used only to put the Nordic counts on a per-million scale.
 // ASSUMPTION (not from a source file): SE 110k, NO 55k, DK 60k.
@@ -119,13 +122,29 @@ function readDst(file) {
   }
 }
 
-function readNorway(file) {
+// Norway: the 2025 top-10 file has real counts; the cleaned history (clean-norway-history.mjs)
+// has ranks only, 1880 to 2025. ASSUMPTION: for 2011 to 2024 a rank is given the count the
+// 2025 file shows for that rank (girls 386 down to 308, boys 477 down to 337), so popularity is an
+// estimate. Names that were top 10 only before 2011 get the smallest popularity (a vintage name).
+function readNorway(file, historyFile) {
+  const counts = { F: [], M: [] }
+  const byName = { F: new Map(), M: new Map() }
   let sex
   for (const line of readFileSync(file, 'utf8').split(/\r?\n/)) {
     const [name, n] = line.split(';')
     if (/^Girl/i.test(name)) sex = 'F'
     else if (/^Boy/i.test(name)) sex = 'M'
-    else if (name && sex && n) addScandi('NO', sex, name.trim(), Number(n), 1)
+    else if (name && sex && n) { counts[sex].push(Number(n)); byName[sex].set(fold(name), Number(n)) }
+  }
+  const years = WINDOW.to - WINDOW.from + 1
+  const [head, ...lines] = readFileSync(historyFile, 'utf8').trim().split('\n')
+  if (head !== 'year,gender,rank,name,combined_spellings') throw new Error('unexpected Norway history header')
+  for (const line of lines) {
+    const [y, g, r, name] = line.split(',')
+    const sx = g === 'girl' ? 'F' : 'M'
+    if (+y < WINDOW.from) { addScandi('NO', sx, name, 0.01, years); continue }
+    const real = +y === WINDOW.to ? byName[sx].get(fold(name)) : undefined
+    addScandi('NO', sx, name, real ?? counts[sx][+r - 1], years)
   }
 }
 
@@ -186,6 +205,7 @@ export function build({ seed }) {
     const sd = seed.get(key)
     let genders
     if (sd) genders = [...sd.genders]
+    else if (GENDER_OVERRIDES[key]) genders = [GENDER_OVERRIDES[key]]
     else {
       const t = sum.M + sum.F
       const minority = Math.min(sum.M, sum.F) / t
@@ -236,14 +256,14 @@ export function calibrate(rows) {
 
 function main() {
   const { values } = parseArgs({ options: {
-    raw: { type: 'string' }, ssa: { type: 'string' }, ons: { type: 'string' }, norway: { type: 'string' },
+    raw: { type: 'string' }, ssa: { type: 'string' }, ons: { type: 'string' }, norway: { type: 'string' }, 'norway-history': { type: 'string', default: 'scripts/names/source-data/norway-top10-history.csv' },
     seed: { type: 'string', default: 'supabase/seed/names_starter.sql' },
     out: { type: 'string', default: 'scripts/names/source-data/candidates.json' },
     calibrate: { type: 'boolean', default: false },
   } })
   for (const k of ['raw', 'ssa', 'ons', 'norway']) if (!values[k]) { console.error(`missing --${k}`); process.exit(1) }
   readSsa(values.ssa); readOns(values.ons)
-  readScb(join(values.raw, 'scb.xlsx')); readDst(join(values.raw, 'dst-2025.html')); readNorway(values.norway)
+  readScb(join(values.raw, 'scb.xlsx')); readDst(join(values.raw, 'dst-2025.html')); readNorway(values.norway, values['norway-history'])
   readItaly(join(values.raw, 'italy.html')); readIbge(join(values.raw, 'ibge.json'))
   const all = build({ seed: readSeedNames(values.seed) })
   if (values.calibrate) { console.log(JSON.stringify(calibrate(all), null, 1)); return }
