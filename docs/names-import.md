@@ -45,7 +45,7 @@ Scandinavia is a per-million average over the three countries; the approximate y
 
 ## What is tagged so far
 
-Only tagged names are inserted. At the time of this PR: 897 boys are tagged (1,012 boy names with the 115 starters), so the default deck for one gender (boys, all origins) has more than 1,000 names. **No girl or neutral names are tagged yet**: those decks still hold only the starter names (110 girls, 80 neutral). 3,907 candidates are untagged (see `next-batch.mjs`).
+Only tagged names are inserted. At the time of this PR: 897 boys and 896 girls are tagged, so the default deck for one gender (all origins) has more than 1,000 names for boys (1,012) and for girls (1,006), counting the starters. **No neutral names are tagged yet** (the neutral deck still holds only the 80 starters). 3,011 candidates are untagged (see `next-batch.mjs`).
 
 ## Attribution
 

@@ -20,6 +20,7 @@ do $$ begin
             and n.origins = b.origins and n.popularity = b.popularity) = 305, 'existing rows changed';
   assert (select count(*) from public.names where is_starter) = 32, 'starter count changed';
   assert (select count(*) from public.names where gender = 'boy') >= 1000, 'default boy deck under 1,000';
+  assert (select count(*) from public.names where gender = 'girl') >= 1000, 'default girl deck under 1,000';
   assert not exists (select 1 from public.names n where id not in (select id from before_ids) and meaning <> 'Meaning uncertain'), 'new names must default to Meaning uncertain';
   assert not exists (select 1 from public.names where name !~ '^[A-ZÀ-Þ][A-Za-zÀ-ÿ''-]{1,19}$'), 'bad name format';
   assert not exists (select 1 from public.names where origins <> '{}' and not (origins <@ array['English','Irish','Scottish','Welsh','French','Spanish','Italian','German','Scandinavian','Portuguese','Greek','Latin','Hebrew','Arabic','Indian','Japanese','African','Slavic','Celtic','Other'])), 'bad origin';

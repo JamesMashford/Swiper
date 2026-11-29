@@ -46,7 +46,7 @@ eddie|b|En|pl,vi|2|Friendly, bouncy and full of mischief.
 lorenzo|b|La,It|el,ro|3|Sunny and Italian, with a Renaissance glow.
 luis|b|Ge,Sp|cl,sh|2|Simple, smooth and well loved.
 jakob|b|He|bi,cl|2|Steady and gentle, a Scandinavian classic.
-eduardo|b|En,Sp|cl,el|4|Warm and elegant, a Latin take on Edward.
+eduardo|b|En,Sp|cl,el|3|Warm and elegant, a Latin take on Edward.
 aksel|b|Sk|sh,st|2|Crisp and Nordic with a strong, clean sound.
 anderson|b|En,Sc|mo,st|3|Confident and surname-smart with a modern ring.
 oskar|b|Sk,Ir|st,li|2|Cheerful and bookish with a strong Nordic feel.
@@ -57,13 +57,13 @@ nicholas|b|Gr,En|cl,so|3|Friendly and traditional, with Nick or Nico close by.
 amir|b|Ar|ro,sh|2|Short, noble and quietly regal.
 thiago|b|Pt,He|mo,st|2|Confident and sporty with a Brazilian beat.
 ibrahim|b|Ar,He|cl,st|3|A name of deep tradition and gentle strength.
-otis|b|Gr,En|vi,pl|2|Soulful and a little jazzy, with vintage cool.
+otis|b|Ge,En|vi,pl|2|Soulful and a little jazzy, with vintage cool.
 ricardo|b|Ge,Sp|cl,st|3|Bold and warm, a Latin favourite.
 miguel|b|He,Sp|cl,st|2|Strong and kind with a Latin sparkle.
 fabian|b|La,Ge|el,li|3|Stylish and gentle with a dash of poetry.
 aston|b|En|st,mo|2|Sleek and speedy with a British accent.
 douglas|b|Sc,Ce|cl,st|2|Dark river and strong feel, a Scottish classic.
-luciano|b|La,It|el,so|4|Light-filled and romantic, with a lovely Italian lilt.
+luciano|b|La,It|el,so|3|Light-filled and romantic, with a lovely Italian lilt.
 filip|b|Gr,Sl|cl,sh|2|Neat and friendly, a favourite across northern Europe.
 theodor|b|Gr,Ge|cl,ro|3|A grown-up classic with Theo as its easy nickname.
 melvin|b|En,Ir|vi,pl|2|Vintage and cheerful with a friendly ring.
@@ -88,7 +88,7 @@ logan|b|Sc,Ce|st,mo|2|Smooth and sturdy with a Highland feel.
 matthew|b|He|bi,cl|2|Friendly and dependable, with Matt or Matty close by.
 jackson|b|En|st,mo|2|Confident and upbeat, with Jack as a friendly nickname.
 harrison|b|En|cl,st|3|Polished and strong, with Harry as the easy pet name.
-jayden|b|He,En|mo,so|2|Light and modern with a flowing sound.
+jayden|b|He,En|mo,so|2|Breezy and bright, a name that glides off the tongue.
 anthony|b|La|cl,st|3|Classic and confident, with Tony or Ant as friendly options.
 mattia|b|He,It|el,so|3|Italian and gentle, a lovely twist on Matthew.
 carter|b|En|st,mo|2|Sturdy and confident with a modern surname feel.
@@ -162,7 +162,7 @@ jaxson|b|En|mo,st|2|Lively and modern with a snappy sound.
 ayden|b|Ir,Ce|mo,so|2|Light and breezy with a fiery root.
 dexter|b|La,En|el,pl|2|Clever and cool with a playful side.
 wesley|b|En|cl,so|2|Friendly and gentle, easy to like.
-kayden|b|Ir,En|mo,so|2|Light and modern, easy on the ear.
+kayden|b|Ir,En|mo,so|2|Soft-edged and sunny, easy to call across a playground.
 brandon|b|En|mo,st|2|Easygoing and popular with a strong, clear sound.
 elmer|b|En,Ge|vi,pl|2|A snug, quirky vintage pick.
 bentley|b|En|mo,el|2|Smooth and stylish with a touch of luxury.
@@ -199,7 +199,7 @@ camden|b|Sc,En|mo,so|2|Urban and stylish with a London feel.
 hayden|b|En|mo,so|2|Light and easy with a gentle sound.
 seth|b|He|bi,sh|1|Short, steady and quietly strong.
 myles|b|La,En|cl,so|1|Smooth and warm with an old-world touch.
-kaiden|b|En|mo,so|2|Light and modern with a flowing sound.
+kaiden|b|En|mo,so|2|Smooth and easygoing with a gentle rhythm.
 jayce|b|En|mo,sh|1|Bright and snappy with a trendy ring.
 calvin|b|La,Fr|cl,li|2|Clever and kind with a bookish heart.
 eric|b|Sk,Ge|cl,st|2|Strong and steady with a Viking heritage.
@@ -235,7 +235,7 @@ bryan|b|Ir,Ce|cl,st|2|Strong and steady, with Bry as a friendly short form.
 xander|b|Gr|st,mo|2|Bold and breezy with a cool edge.
 archer|b|En|st,na|2|Sharp-eyed and adventurous with a woodland feel.
 rocco|b|Ge,It|st,pl|2|Cheeky, bold and full of Italian swagger.
-kaden|b|En|mo,so|2|Light and modern, easy to say.
+kaden|b|En|mo,so|2|Quick, light and friendly, simple to say.
 spencer|b|En|cl,st|2|Friendly and well-mannered with a surname feel.
 peter|b|Gr,He|cl,bi|2|Steady and kind, a rock-solid favourite.
 judah|b|He|bi,so|2|Gentle and strong with a biblical heritage.

@@ -60,14 +60,14 @@ stephen|b|Gr|cl,so|2|Gentle and dependable, a crown-wearing classic.
 reid|b|En,Sc|sh,st|1|Short, crisp and quietly confident.
 travis|b|En,Fr|mo,so|2|Laid-back and friendly with a wandering spirit.
 devin|b|Ir,Ce|mo,so|2|Easygoing and friendly with a poet's touch.
-layton|b|En|mo,so|2|Light and modern with a flowing sound.
+layton|b|En|mo,so|2|Relaxed and cheerful with a laid-back lilt.
 nico|b|Gr,It|sh,pl|2|Short, sunny and full of cheer.
 raymond|b|Ge|cl,vi|2|Warm and old-fashioned, with Ray as an easy short form.
 freddy|b|Ge,En|pl,vi|2|Happy, bouncy and full of mischief.
 cohen|b|He|mo,so|2|Calm and thoughtful with a modern feel.
 rudy|b|Ge,En|pl,vi|2|Cheerful and cuddly with a retro charm.
 leonard|b|Ge|cl,st|2|Brave as a lion and kind as a grandad.
-jaiden|b|En|mo,so|2|Light and modern, easy to say.
+jaiden|b|En|mo,so|2|Sunny and spirited, easy to love.
 jaylen|b|En|mo,so|2|Smooth and breezy with a sporty flair.
 mario|b|La,It|cl,pl|3|Cheerful and classic with an Italian glow.
 cruz|b|Sp,Pt|sh,st|1|Short and bold with a Latin edge.
@@ -78,7 +78,7 @@ umar|b|Ar|cl,st|2|Strong and wise, a name of deep tradition.
 joe|b|He|sh,pl|1|Friendly and unfussy, a pocket-sized classic.
 adonis|b|Gr|my,el|3|Handsome and mythical with Greek glamour.
 ismail|b|Ar,He|cl,so|3|Gentle and heard, a name of deep tradition.
-aryan|b|In,Ar|st,mo|3|Noble and bright, used across several cultures.
+aryan|b|In,Ar|st,mo|2|Noble and bright, used across several cultures.
 fletcher|b|En|vi,st|2|Crafty and sharp with a bow-maker's heritage.
 giorgio|b|Gr,It|el,st|2|Smooth and stylish with Italian flair.
 karson|b|En|mo,st|2|Sturdy and sleek with a surname feel.
@@ -110,7 +110,7 @@ zayd|b|Ar|sh,so|1|Bright and growing, a short and kind name.
 ayan|b|Ar,In|so,mo|2|Light and gifted, a friendly modern choice.
 johnathan|b|He|bi,cl|3|Kind and thoughtful with Jon or Jonny close by.
 marshall|b|En,Fr|st,vi|2|Sturdy and dependable with a military past.
-kayson|b|En|mo,so|2|Light and modern with a flowing sound.
+kayson|b|En|mo,so|2|Bouncy and bright with a modern snap.
 shane|b|Ir,He|sh,st|1|Short, easygoing and a bit rebellious.
 malcolm|b|Sc,Ce|cl,so|2|Gentle and thoughtful with a Highland heritage.
 warren|b|Ge,En|vi,st|2|Cosy and sturdy with a countryside feel.
@@ -157,7 +157,7 @@ solomon|b|He|bi,ro|3|Wise and kind with a biblical glow.
 denis|b|Gr,Fr|cl,so|2|Friendly and easy, a long-time favourite across Europe.
 odin|b|Sk|my,st|2|Mighty and mythical, a Norse god's name.
 drake|b|En|st,na|1|Bold and sleek with a dragon's might.
-kason|b|En|mo,so|2|Light and modern, easy to say.
+kason|b|En|mo,so|2|Neat and cheerful, a fresh pick with easy sound.
 clark|b|En|cl,li|1|Neat and clever with a bookish feel.
 adan|b|He,Sp|cl,sh|2|Simple and warm, the Spanish Adam.
 colby|b|En|mo,pl|2|Friendly and breezy with a countryside feel.
@@ -191,7 +191,7 @@ phillip|b|Gr|cl,so|2|Friendly and gentle, a lover of horses.
 hugh|b|Ge,Ce|sh,vi|1|Short, kind and quietly dignified.
 aden|b|Ir,Ar|mo,so|2|Light and fiery with a smooth sound.
 bruce|b|Fr,Sc|st,cl|1|Strong and straightforward with a Scottish feel.
-jayson|b|En|mo,so|2|Light and modern, easy to say.
+jayson|b|En|mo,so|2|Bright and breezy, a friendly take on Jason.
 ronald|b|Sk,Sc|cl,vi|2|Warm and old-school with Ron or Ronnie close by.
 arham|b|Ar|so,mo|2|Gentle and merciful, a name of deep tradition.
 huxley|b|En|li,pl|2|Clever and cheeky with a literary link.
@@ -239,7 +239,7 @@ ares|b|Gr|my,st|2|Bold and mythic, a god-of-war name.
 rian|b|Ir,Ce|sh,so|2|Short, soft and quietly strong.
 trey|b|En|sh,pl|1|Cool and sporty, a snappy short name.
 kellan|b|Ir,Ce|st,so|2|Strong and gentle with an Irish heritage.
-lucian|b|La,En|el,li|3|Bright and elegant with a bookish glow.
+lucian|b|La,En|el,li|2|Bright and elegant with a bookish glow.
 yaseen|b|Ar|cl,so|2|Gentle and wise, a name of deep tradition.
 keaton|b|En|mo,so|2|Easygoing and cool with a surname feel.
 laith|b|Ar|st,sh|1|Brave as a lion, short and bold.
@@ -260,7 +260,7 @@ benedict|b|La|cl,so|3|Kind and thoughtful with a blessed meaning.
 koa|b|Ot|na,sh|2|Short and strong with a tropical tree feel.
 rowen|b|Ce,En|na,so|2|Gentle and woodland-calm with a rowan-tree link.
 makai|b|Ot|na,so|2|Smooth and breezy with an ocean feel.
-kylan|b|Ir,Ce|mo,so|2|Light and modern, easy on the ear.
+kylan|b|Ir,Ce|mo,so|2|Soft and sleek with a calm, modern ring.
 mathew|b|He|cl,so|2|Friendly and dependable, a classic spelling.
 alberto|b|Ge,It|cl,el|3|Warm and noble with Italian charm.
 danilo|b|He,Sl|so,el|3|Gentle and musical with a Slavic and Latin ring.
@@ -276,7 +276,7 @@ devon|b|En,Ce|mo,so|2|Easygoing and friendly with a countryside feel.
 faris|b|Ar|st,so|2|Noble knight, brave and kind.
 mack|b|Sc,Ir|sh,st|1|Short, strong and a little cheeky.
 roland|b|Ge,Fr|li,st|2|Brave and noble, a knight's storybook name.
-kaison|b|En|mo,so|2|Light and modern with a flowing sound.
+kaison|b|En|mo,so|2|Playful and fresh with an easy, rolling sound.
 ozzy|b|En,Ge|pl,sh|2|Cheeky and cuddly with a rock-and-roll grin.
 saint|b|En,Fr|st,mo|1|Gentle and bold, a name with a halo.
 yousef|b|Ar,He|cl,so|2|Kind and gentle, a name of deep tradition.
@@ -309,5 +309,5 @@ clay|b|En|na,sh|1|Down-to-earth and short with a sculptor's feel.
 krish|b|In|sh,so|1|Short, bright and loved across India.
 rico|b|Sp,It|sh,pl|2|Short, sunny and a bit cheeky.
 nelson|b|En,Ir|cl,st|2|Sturdy and warm with a seafaring feel.
-vihaan|b|In|so,mo|3|Bright and fresh, the dawn of something new.
+vihaan|b|In|so,mo|2|Bright and fresh, the dawn of something new.
 trent|b|En,La|sh,st|1|Short and sturdy with a river feel.

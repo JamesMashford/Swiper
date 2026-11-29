@@ -15,7 +15,7 @@ gary|b|Ge,En|vi,pl|2|Friendly and cheery with a retro feel.
 jamal|b|Ar|el,so|2|Handsome and graceful, a name of warm confidence.
 cristiano|b|Gr,Pt|el,st|4|Warm and confident with Latin flair.
 kenzo|b|Ja|sh,mo|2|Short, cool and full of style.
-braydon|b|En|mo,so|2|Light and modern, easy to say.
+braydon|b|En|mo,so|2|Upbeat and sporty with a friendly bounce.
 henri|b|Ge,Fr|cl,el|2|Stately and smooth with a French polish.
 cassian|b|La|el,li|3|Elegant and storybook-cool with Roman roots.
 will|b|Ge,En|sh,cl|1|Friendly, straightforward and easy to love.
@@ -108,7 +108,7 @@ markus|b|La,Ge|cl,st|2|Sturdy and steady, a northern European classic.
 sebastien|b|Gr,Fr|el,so|3|Smooth and elegant with French charm.
 yisroel|b|He|cl,bi|3|A name of deep tradition and strength.
 alessio|b|Gr,It|so,el|3|Smooth and sunny with Italian flair.
-jaydon|b|En|mo,so|2|Light and modern, easy to say.
+jaydon|b|En|mo,so|2|Cool and cheerful, a pocket-sized charmer.
 simeon|b|He|bi,vi|3|Gentle and old-fashioned, a thoughtful biblical name.
 brogan|b|Ir,Ce|mo,st|2|Sturdy and cheerful with an Irish charm.
 kaiser|b|Ge,La|ro,st|2|Imperial and bold, a ruler's name.
@@ -121,7 +121,7 @@ ambrose|b|Gr,En|vi,li|2|Immortal and gentle with a poetic ring.
 denzel|b|En,Ce|st,mo|2|Smooth and confident with a star's glow.
 harlem|b|En|mo,pl|2|Musical and lively with a city beat.
 bernard|b|Ge,Fr|vi,st|2|Strong as a bear, with Bernie as a cuddly nickname.
-kyren|b|En,Ir|mo,so|2|Light and modern with a flowing sound.
+kyren|b|En,Ir|mo,so|2|Sleek and gentle with an easy modern feel.
 tyrone|b|Ir,Ce|st,vi|2|Smooth and strong with an Irish heritage.
 jadon|b|He,En|mo,so|2|Thankful and bright with a smooth sound.
 lyle|b|Fr,Sc|sh,vi|1|Neat and gentle with a retro charm.
@@ -185,7 +185,7 @@ perry|b|En|vi,pl|2|Cheerful and easy with a vintage sparkle.
 sammy|b|He|pl,so|2|Cheerful and cuddly with a friendly grin.
 caius|b|La|st,li|1|Joyful and ancient with a Roman glow.
 finnian|b|Ir,Ce|so,li|3|Fair and gentle with an Irish storybook feel.
-jaydan|b|En|mo,so|2|Light and modern, easy on the ear.
+jaydan|b|En|mo,so|2|Light on its feet and easy on the ear.
 zephyr|b|Gr|na,so|2|Gentle as a west wind, light and free.
 ansh|b|In|sh,so|1|Small piece of the heart, short and sweet.
 viraj|b|In|ro,st|2|Radiant and regal, a name of shining strength.
@@ -204,7 +204,7 @@ lyndon|b|En|vi,so|2|Gentle and leafy with a vintage ring.
 devan|b|Ir,Ce|mo,so|2|Easygoing and friendly, a light modern pick.
 jarvis|b|Ge,En|vi,pl|2|Sharp and chatty with a retro charm.
 micaiah|b|He|bi,lo|3|Gentle and thoughtful with a biblical feel.
-siddharth|b|In|cl,so|3|Wise and gentle, a name of deep reflection.
+siddharth|b|In|cl,so|2|Wise and gentle, a name of deep reflection.
 zavian|b|En,Sp|mo,el|3|Smooth and bright with a stylish sound.
 malek|b|Ar,He|ro,sh|2|Kingly and calm with a quiet confidence.
 luther|b|Ge|vi,st|2|Strong and thoughtful with an old-world feel.
@@ -284,7 +284,7 @@ vinnie|b|La,It|pl,vi|2|Cheerful and cheeky with an Italian-American feel.
 chester|b|En,La|vi,pl|2|Cosy and old-fashioned with a snug charm.
 graham|b|En,Sc|cl,so|2|Friendly and unpretentious with a Scottish touch.
 emanuele|b|He,It|cl,so|4|Warm and hopeful, the Italian Emmanuel.
-emiliano|b|La,It|el,so|5|Smooth and warm with a Latin lilt.
+emiliano|b|La,It|el,so|4|Smooth and warm with a Latin lilt.
 tucker|b|En|pl,mo|2|Cheerful and sturdy with a cosy ring.
 grant|b|En,Sc|cl,st|1|Short and steady with a generous feel.
 walker|b|En|mo,st|2|Adventurous and easygoing, always on the move.
