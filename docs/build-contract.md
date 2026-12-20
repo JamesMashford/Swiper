@@ -3,13 +3,13 @@
 Shared agreements so several people can build in parallel. `PLAN.md` is the product plan; this file fixes the interfaces. If something here conflicts with `PLAN.md`, this file wins (it records later decisions).
 
 ## Decisions that differ from or refine PLAN.md
-- Dislikes are recorded per person and never hide a name from the partner. A match needs both partners to like the name. Either partner can change their swipe later (upsert on `swipes`).
-- No embeddings in v1 (the model cannot be downloaded in the build environment). "Taste" similarity uses `style_tags`, `origins`, `gender`, `syllables` overlap computed in SQL. `names.embedding` stays null; pgvector can be added later.
+- Dislikes are recorded per person and one partner's dislike never hides a name from the other on its own. A match needs both partners to like the same Name; a Name is per gender, so the two gender versions of a name never match each other (`GLOSSARY.md`, `docs/adr/0001-names-are-per-gender.md`). Either partner can change their swipe later (upsert on `swipes`), see the Likes screen below.
+- No embeddings. "Taste" similarity uses `style_tags`, `origins`, `gender`, `syllables` overlap computed in SQL. `names.embedding` stays null. **Embeddings stay out until the simulated couples (`docs/simulated-couples.md`) show a low match rate.**
 - No web push in v1. Match alerts are in-app, via Supabase Realtime plus a polling fallback.
-- Name data is a hand-written starter set (about 300 names), not full SSA/ONS data. `popularity` is a rough 1 to 100 relative score, not a birth count.
+- Name data: a hand-written starter set of 305 names plus an import of public national statistics for five markets (`docs/names-import.md`), 2,546 names in all. `names.popularity` is a rough 1 to 100 relative score, not a birth count; real per-market popularity is in `name_market_popularity`.
 - Demo mode (`VITE_MOCK`) is legacy and covers only sign-in and nursery. Do not extend it.
 
-## Database (already applied on the live project: migrations 20261108000000, ...100, ...200)
+## Database (applied to the live project by hand; each section below names its migration)
 Tables: `profiles`, `nurseries(id, invite_code, surname, genders text[], origins text[])`, `nursery_members`, `names`, `swipes(user_id, name_id, liked)`, `matches(nursery_id, name_id, created_at)`, `rankings(nursery_id, user_id, name_id, position)`, `duels(id, nursery_id, user_id, winner_name_id, loser_name_id, created_at)`.
 Row level security: a person reads only their own `swipes`, `rankings`, `duels`. Members read their nursery's `matches`. Signed-in users read all `names`. `matches` is written only by triggers.
 Swipe with: `supabase.from('swipes').upsert({ name_id, liked }, { onConflict: 'user_id,name_id' })` (`user_id` defaults to `auth.uid()`).
@@ -19,7 +19,7 @@ All functions are `security definer`, `set search_path = ''`, callable only by `
 
 - `names.is_starter boolean not null default false`.
 - `public.suggest_names(p_n int default 10)` returns `table(id bigint, name text, gender text, origins text[], meaning text, style_tags text[], syllables smallint, popularity integer, blurb text)`.
-  Uses `auth.uid()` and the caller's nursery. Never returns names the caller already swiped. Applies the nursery's `genders` and `origins` filters (empty `origins` means all). If the caller has fewer than 15 likes, serve unswiped starter names (`is_starter`) in random order, topping up with other unswiped names if the starters run out. Otherwise rank by taste: tag, origin, gender and syllable overlap with names weighted 3x for matches, 1x for the caller's own likes, 1x for the partner's likes, minus the same for the caller's dislikes; roughly 20% of each batch is random. A name the partner disliked may still be returned. Returns at most `p_n` rows; empty set when the deck is exhausted.
+  Uses `auth.uid()` and the caller's nursery. Never returns names the caller already swiped. Applies the nursery's `genders`, `origins` and `markets` filters (empty means all). If the caller has fewer than 15 likes, serve the starter deck (see "Starter sets per market"). Otherwise rank by taste: tag, origin, gender and syllable overlap with names weighted 3x for matches, 1x for the caller's own likes, 1x for the partner's likes, minus the same for the caller's dislikes, and a further -2 for a Rejected name (both partners disliked it); roughly 20% of each batch is random. A name the partner disliked may still be returned. See "Pending, Rejected and the other gender version" for the rest. Returns at most `p_n` rows; empty set when the deck is exhausted.
 - `public.save_ranking(p_name_ids bigint[])` returns void. Replaces the caller's ranking for their nursery with exactly this order (position 0 = favourite). Ids must be current matches of the caller's nursery, else raise.
 - `public.shortlist_scores()` returns `table(name_id bigint, name text, gender text, meaning text, my_position integer, my_elo integer, combined_rank integer)` for the caller's nursery matches. `my_position` is null if the caller has not ranked it (otherwise 0-based position among the caller's ranked matches, gap-free). `my_elo` is the caller's own Elo (start 1000, K=32, from the caller's `duels` in `created_at` order). `combined_rank` 1 = best for the couple, built from both partners' rankings and Elo. There is deliberately NO combined numeric score column: a partner could subtract their own numbers to recover the other's ranking (test finding F3).
 - `public.leave_nursery()` returns void: the caller leaves their nursery. A trigger on `nursery_members` delete removes all `matches` of that nursery (cascading rankings and duels) so a later joiner is compared fresh against the remaining member, and deletes the nursery when it has no members left.
@@ -35,11 +35,26 @@ All functions are `security definer`, `set search_path = ''`, callable only by `
 - `suggest_names` applies it to the starter deck and the taste-ranked deck. A name with no market rows at all passes any market filter (no per-market data exists until the import); a name that has market rows but none in the nursery's markets is never served.
 - `nurseries_origins_count` is now 20 (Portuguese made 20 origins).
 
+## Pending, Rejected and the other gender version (migrations 20261129000000, ...100, ...200)
+- **Pending boost** (from 15 likes): about 30% of a batch (`round(0.3 * n)`, never more than the taste slots) is Pending names, those the partner liked and the caller has not swiped, taken from the taste-ranked part, only from inside the nursery's gender, origin and market filters. Cards are shuffled with no marker. Not used below 15 likes.
+- **Rejected signal**: a name both partners disliked counts against its tags, origins, gender and syllables for both: a further -2 on top of each partner's own -1 (the mirror of a Match's +3). A Split name (one likes, one dislikes) or a lone partner dislike adds nothing beyond each partner's own swipe. Nothing exposes Split or Rejected to either partner.
+- **Other gender version hidden**: `suggest_names` never offers any gender version of a name the caller has swiped, in the starter and taste decks. Names are compared with `public.fold_name` (lower case, accents folded with `unaccent`); respellings stay separate. Only the caller's own swipes count. Matching is unchanged.
+
+## Starter sets per market (migration 20261222000000, seed `supabase/seed/starter_markets.sql`)
+- `public.starter_market(name_id, market)`: each market's fixed starter set, about 30 names each, spread across genders, origins and styles, every name popular in that market. Generated by `scripts/names/pick-starters.mjs`; `node scripts/validate-seed.mjs` checks each market has its set. The 32 original starters keep `is_starter` and join the markets where they are popular.
+- Under 15 likes, `suggest_names` deals the starter sets of the nursery's markets one market after another, in random order (all five when no market is chosen), inside the other filters. A nursery restricted to a market never sees another market's starter. After the starters it carries on with other names. A starter that belongs to no set (an older database) is served first, as before.
+
+## Origin counts (migration 20261221000000)
+- `public.origin_name_counts(p_genders text[], p_markets text[] default '{}')` returns `table(origin text, names integer)`: counts only, for signed-in users only, with the same gender and market filters as `suggest_names`. A name with two origins counts under both. Settings shows the count on each origin chip, following the gender and market chips before they are saved.
+
+## Likes screen (`app/src/screens/LikesScreen.tsx`, the Likes tab)
+- Shows only the caller's own likes and dislikes (nothing about the partner, Split or Rejected) and lets them flip any of them (upsert on `swipes`). Flipping a Match to a dislike first asks for confirmation: the name leaves the shortlist for both partners, with its ranking and head-to-head results; the partner is not notified. The database already does the removal (the swipe trigger deletes the match; rankings and duels cascade).
+
 ## National name statistics import (issue #13)
 See `docs/names-import.md`. Generated `supabase/seed/names_import.sql` adds tagged names and market rows after `names_starter.sql`; `node scripts/names/validate-import.mjs` checks it.
 
 ## Starter name data contract
-Columns: `name`, `gender` (`boy`|`girl`|`neutral`), `origins` (values from the list below), `meaning` (one short plain sentence, no invented etymology: if unsure say "Meaning uncertain"), `style_tags` (values from the list below), `syllables`, `popularity` (1 to 100), `blurb` (one friendly line, max 90 characters), `is_starter` (about 30 names spread across genders, origins and styles).
+Columns: `name`, `gender` (`boy`|`girl`|`neutral`), `origins` (values from the list below), `meaning` (one short plain sentence, no invented etymology: if unsure say "Meaning uncertain"), `style_tags` (values from the list below), `syllables`, `popularity` (1 to 100), `blurb` (one friendly line, max 90 characters; for imported names it is built from the origin and style tags only, never from a guessed meaning), `is_starter` (about 30 names spread across genders, origins and styles).
 Origins: English, Irish, Scottish, Welsh, French, Spanish, Italian, German, Scandinavian, Portuguese, Greek, Latin, Hebrew, Arabic, Indian, Japanese, African, Slavic, Celtic, Other.
 Style tags: classic, modern, vintage, nature, short, long, strong, soft, royal, literary, biblical, mythological, unisex-feel, playful, elegant.
 
