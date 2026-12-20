@@ -58,7 +58,7 @@ async function scenario(scope, { width, height, reducedMotion = 'no-preference',
   try {
     await fn({ ctx, page, mock, c, errors })
   } catch (e) {
-    c('scenario completed without exception', false, String(e.message).split('\n')[0])
+    c('scenario completed without exception', false, String(e.message).split('\n').slice(0, 6).join(' | '))
   }
   c('no console errors / page errors', errors.length === 0, errors.slice(0, 3).join(' | '))
   await ctx.close()
@@ -351,12 +351,12 @@ for (const vp of VIEWPORTS) {
     await page.getByRole('button', { name: 'neutral', exact: true }).click()
     await page.getByRole('button', { name: 'girl', exact: true }).click() // would leave none selected
     c('cannot deselect the last gender', /at least one gender/i.test(await page.getByRole('alert').innerText()))
-    await page.getByRole('button', { name: 'Irish', exact: true }).click()
+    await page.getByRole('button', { name: /^Irish\b/ }).click()
     await page.getByRole('button', { name: 'Save filters' }).click()
     await page.getByText(/new filters apply/i).waitFor()
     await page.reload({ waitUntil: 'domcontentloaded' })
     await tab(page, 'Settings').waitFor()
-    c('filters persist after reload', (await page.getByRole('button', { name: 'Irish', exact: true }).getAttribute('aria-pressed')) === 'true' && (await page.getByRole('button', { name: 'girl', exact: true }).getAttribute('aria-pressed')) === 'true' && (await page.getByRole('button', { name: 'boy', exact: true }).getAttribute('aria-pressed')) === 'false')
+    c('filters persist after reload', (await page.getByRole('button', { name: /^Irish\b/ }).getAttribute('aria-pressed')) === 'true' && (await page.getByRole('button', { name: 'girl', exact: true }).getAttribute('aria-pressed')) === 'true' && (await page.getByRole('button', { name: 'boy', exact: true }).getAttribute('aria-pressed')) === 'false')
     await tab(page, 'Swipe').click()
     await page.getByTestId('top-card').waitFor()
     const first = await page.getByTestId('top-card').getAttribute('aria-label')
@@ -726,6 +726,42 @@ for (const vp of VIEWPORTS) {
     c('leave: calls leave_nursery and returns to the nursery setup screen', mock.leaveCalls === 1)
     c('leave: used an in-page confirmation, not window.confirm', dialogs === 0)
     c('leave: the shared matches were cleared', mock.state.matches.filter((m) => m.nursery_id === nid).length === 0)
+  })
+
+  // ============ 13. origin chips with counts ============
+  await scenario(`origin-counts ${tag}`, vp, async ({ page, mock, c }) => {
+    await seedCouple(mock)
+    const expect = (gs) => {
+      const out = {}
+      for (const n of mock.names) if (gs.includes(n.gender)) for (const o of n.origins) out[o] = (out[o] ?? 0) + 1
+      return out
+    }
+    await goto(page, '#settings')
+    await signIn(page, 'a@x.test')
+    const chip = (o) => page.getByRole('button', { name: new RegExp(`^${o}\\b`) }).filter({ has: page.locator('span') })
+    await chip('Irish').waitFor()
+    const all = expect(['boy', 'girl', 'neutral'])
+    c('every origin chip shows its name count', (await chip('Irish').innerText()).includes(String(all.Irish)) && (await chip('Greek').innerText()).includes(String(all.Greek)), `${await chip('Irish').innerText()} / ${await chip('Greek').innerText()}`)
+    c('an origin with no names shows 0', /0/.test(await chip('Slavic').innerText()), await chip('Slavic').innerText())
+    c('the count is also spoken ("names")', /names/.test(await chip('Irish').innerHTML()))
+    // Change the gender filter: counts follow before saving.
+    await page.getByRole('button', { name: 'boy', exact: true }).click()
+    await page.getByRole('button', { name: 'girl', exact: true }).click()
+    const neutralOnly = expect(['neutral'])
+    await page.waitForFunction((n) => [...document.querySelectorAll('button')].some((b) => /^Irish/.test(b.textContent) && b.textContent.includes(String(n))), neutralOnly.Irish ?? 0)
+    c('counts follow the gender chips without saving', (await chip('Irish').innerText()).includes(String(neutralOnly.Irish ?? 0)), await chip('Irish').innerText())
+    c('origin chips: touch targets >= 44px', (await smallTargets(page)).length === 0, (await smallTargets(page)).join('; '))
+    c('origin chips: no horizontal scroll', await noHScroll(page))
+    c('origin chips: every focusable shows a focus indicator', (await focusIndicatorGaps(page, 30)).length === 0)
+  })
+
+  await scenario(`origin-counts-old-db ${tag}`, vp, async ({ page, mock, c }) => {
+    mock.missingCounts = true
+    await seedCouple(mock)
+    await goto(page, '#settings')
+    await signIn(page, 'a@x.test')
+    await page.getByRole('button', { name: 'Irish', exact: true }).waitFor()
+    c('without the database function the chips still work and show no counts', (await page.getByRole('button', { name: 'Irish', exact: true }).count()) === 1)
   })
 
   // ============ 10. sign out / other user ============

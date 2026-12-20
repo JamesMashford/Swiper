@@ -245,6 +245,13 @@ export function createMock({ origin, names = makeNames() }) {
         rec(204)
         return route.fulfill({ status: 204, headers: CORS })
       }
+      if (fn === 'origin_name_counts') {
+        if (mock.missingCounts) { rec(404); return json(route, 404, { code: 'PGRST202', message: 'Could not find the function public.origin_name_counts' }) }
+        const counts = {}
+        for (const n of names) if ((body.p_genders ?? []).includes(n.gender)) for (const o of n.origins) counts[o] = (counts[o] ?? 0) + 1
+        rec(200)
+        return json(route, 200, Object.entries(counts).map(([origin, c]) => ({ origin, names: c })))
+      }
       if (fn === 'suggest_names') {
         if (mock.missingRpc) { rec(404); return json(route, 404, { code: 'PGRST202', message: 'Could not find the function public.suggest_names(p_n) in the schema cache' }) }
         const swiped = new Set(s.swipes.filter((x) => x.user_id === me.id).map((x) => x.name_id))
