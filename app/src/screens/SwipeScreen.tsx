@@ -1,3 +1,4 @@
+import { useMotionValue } from 'framer-motion'
 import { useCallback, useEffect, useRef } from 'react'
 import type { NameCard, ScreenProps, TabId } from '../lib/types'
 import SwipeCard, { type CardHandle } from '../swipe/SwipeCard'
@@ -61,6 +62,8 @@ function SwipeBody({ nursery, userId, onNavigate }: Props) {
   const { queue, status, loadError, swipeError, dismissSwipeError, swipe, reload } = useDeck(userId)
   const topRef = useRef<CardHandle>(null)
   const flying = useRef(false)
+  // How far the top card is pulled away (0 to 1); the card behind rises with it.
+  const progress = useMotionValue(0)
 
   const top = queue[0]
   const topId = top?.id
@@ -82,7 +85,8 @@ function SwipeBody({ nursery, userId, onNavigate }: Props) {
   // A different top card means the previous one has finished leaving.
   useEffect(() => {
     flying.current = false
-  }, [topId])
+    progress.set(0)
+  }, [topId, progress])
 
   useEffect(() => {
     function onKey(e: KeyboardEvent) {
@@ -160,6 +164,7 @@ function SwipeBody({ nursery, userId, onNavigate }: Props) {
               card={card}
               surname={nursery.surname}
               isTop={isTop}
+              progress={progress}
               onCommit={commit}
             />
           )

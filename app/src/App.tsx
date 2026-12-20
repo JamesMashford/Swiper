@@ -180,6 +180,10 @@ function Shell({ banner, ...props }: ScreenProps & { banner: Banner | null }) {
         <MatchOverlay
           names={alerts.map((a) => a.name)}
           surname={props.nursery.surname}
+          people={{
+            me: initial(props.members.find((m) => m.user_id === props.userId)?.display_name || props.email),
+            partner: initial(props.members.find((m) => m.user_id !== props.userId)?.display_name),
+          }}
           onSee={() => {
             dismiss()
             change('matches')
@@ -189,6 +193,10 @@ function Shell({ banner, ...props }: ScreenProps & { banner: Banner | null }) {
       )}
     </div>
   )
+}
+
+function initial(name: string | undefined) {
+  return (name ?? '').trim().charAt(0).toUpperCase() || '·'
 }
 
 export default function App() {

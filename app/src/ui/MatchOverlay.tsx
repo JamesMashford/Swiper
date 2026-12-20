@@ -5,28 +5,15 @@ type Props = {
   /** Names of every new match; one shows the name, several show a count and a list. */
   names: string[]
   surname: string
+  /** Initials for the two people, shown meeting in the middle. */
+  people?: { me: string; partner: string }
   onSee: () => void
   onKeep: () => void
 }
 
-const COLORS = ['#4f46e5', '#818cf8', '#f43f5e', '#fbbf24', '#34d399']
-
-// Fixed pseudo-random burst so rendering stays pure.
-const PIECES = Array.from({ length: 22 }, (_, i) => {
-  const angle = (i / 22) * Math.PI * 2 + (i % 3) * 0.2
-  const dist = 110 + ((i * 37) % 90)
-  return {
-    dx: Math.cos(angle) * dist,
-    dy: Math.sin(angle) * dist - 30,
-    rot: (i * 53) % 360,
-    color: COLORS[i % COLORS.length],
-    size: 6 + (i % 3) * 3,
-  }
-})
-
 const FOCUSABLE = 'button:not([disabled]), [href], input:not([disabled]), [tabindex]:not([tabindex="-1"])'
 
-export default function MatchOverlay({ names, surname, onSee, onKeep }: Props) {
+export default function MatchOverlay({ names, surname, people, onSee, onKeep }: Props) {
   const reduce = useReducedMotion()
   const dialog = useRef<HTMLDivElement>(null)
   const primary = useRef<HTMLButtonElement>(null)
@@ -90,26 +77,50 @@ export default function MatchOverlay({ names, surname, onSee, onKeep }: Props) {
         animate={{ scale: 1, y: 0 }}
         transition={{ type: 'spring', stiffness: 260, damping: 20 }}
       >
-        {!reduce && (
-          <div aria-hidden className="pointer-events-none absolute left-1/2 top-24">
-            {PIECES.map((p, i) => (
-              <motion.span
-                key={i}
-                className="absolute rounded-sm"
-                style={{ width: p.size, height: p.size * 1.6, background: p.color }}
-                initial={{ x: 0, y: 0, opacity: 1, rotate: 0 }}
-                animate={{ x: p.dx, y: p.dy + 60, opacity: 0, rotate: p.rot }}
-                transition={{ duration: 1.2, ease: 'easeOut' }}
-              />
-            ))}
+        {/* Soft rings spread out from behind the heading, like a ripple on water. */}
+        {!reduce &&
+          [0, 0.25, 0.5].map((delay) => (
+            <motion.span
+              key={delay}
+              aria-hidden
+              className="pointer-events-none absolute left-1/2 top-[8.5rem] size-40 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-indigo-300"
+              initial={{ scale: 0.4, opacity: 0.7 }}
+              animate={{ scale: 2.6, opacity: 0 }}
+              transition={{ duration: 1.5, delay: 0.15 + delay, ease: 'easeOut' }}
+            />
+          ))}
+        {people && (
+          <div aria-hidden className="relative mx-auto mb-5 flex h-14 w-40 items-center justify-center">
+            <motion.span
+              className="absolute flex size-14 items-center justify-center rounded-full bg-indigo-600 text-lg font-bold text-white ring-4 ring-white"
+              initial={reduce ? false : { x: -110, opacity: 0 }}
+              animate={{ x: -22, opacity: 1 }}
+              transition={{ type: 'spring', stiffness: 170, damping: 18, delay: 0.1 }}
+            >
+              {people.me}
+            </motion.span>
+            <motion.span
+              className="absolute flex size-14 items-center justify-center rounded-full bg-rose-500 text-lg font-bold text-white ring-4 ring-white"
+              initial={reduce ? false : { x: 110, opacity: 0 }}
+              animate={{ x: 22, opacity: 1 }}
+              transition={{ type: 'spring', stiffness: 170, damping: 18, delay: 0.1 }}
+            >
+              {people.partner}
+            </motion.span>
           </div>
         )}
         <p className="text-sm font-semibold uppercase tracking-widest text-indigo-700">
           {many ? 'New matches' : "It's a match"}
         </p>
-        <h2 id="match-title" className="mt-3 break-words text-4xl font-bold leading-tight text-neutral-900">
+        <motion.h2
+          id="match-title"
+          className="mt-3 break-words text-4xl font-bold leading-tight text-neutral-900"
+          initial={reduce ? false : { scale: 0.55, opacity: 0 }}
+          animate={{ scale: 1, opacity: 1 }}
+          transition={{ type: 'spring', stiffness: 220, damping: 12, delay: 0.25 }}
+        >
           {many ? `${names.length} new matches` : full(names[0])}
-        </h2>
+        </motion.h2>
         {many && (
           <ul className="mt-3 max-h-40 overflow-y-auto text-lg font-medium text-neutral-800">
             {names.map((n, i) => (
