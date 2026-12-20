@@ -1,0 +1,319 @@
+sara|g|He|cl,so|2|Gentle and timeless, a favourite in many languages.
+bianca|g|It|el,so|3|Bright and graceful, the Italian word for white.
+nicole|g|Gr,Fr|cl,el|2|Smooth and stylish with a French polish.
+maria|g|He,La|cl,bi|3|A timeless name loved in every corner of the world.
+julia|g|La|cl,el|3|Bright and graceful with a Roman backbone.
+emma|g|Ge|cl,so|2|Simple, warm and endlessly popular.
+amanda|g|La|cl,so|3|Lovable and sweet, a name that means worthy of love.
+livia|g|La|el,so|3|Elegant and calm with an ancient Roman feel.
+laura|g|La|cl,li|2|Laurel-crowned and gentle, a quiet classic.
+elisa|g|He,It|so,el|3|Soft and graceful, an Italian and Nordic favourite.
+rebecca|g|He|bi,cl|3|Warm and kind with Becky or Bex as friendly short forms.
+adele|g|Ge,Fr|el,vi|2|Noble and soft with a musical ring.
+ella|g|Ge,En|sh,so|2|Short and sweet, light as a lullaby.
+agnes|g|Gr,La|vi,so|2|Pure and gentle with a vintage charm.
+alma|g|La,Sp|so,sh|2|Soul and kindness in a short, soft name.
+ana|g|He,Sp|sh,so|2|Simple, warm and loved across the Iberian world.
+lilly|g|En,La|na,pl|2|Fresh and sunny, a flower-bright favourite.
+alicia|g|Ge,Sp|el,so|3|Graceful and noble with a Latin lilt.
+molly|g|Ir,En|pl,so|2|Cheerful and cosy, a friendly Irish favourite.
+ellen|g|Gr,En|cl,so|2|Bright and gentle with a quiet, timeless feel.
+leah|g|He|bi,so|2|Soft and gentle with a biblical heritage.
+nora|g|La,Ir|cl,so|2|Honourable and bright, with a Nordic favour.
+isabelle|g|He,Fr|el,cl|3|Graceful and French, with Belle or Izzy for every day.
+nellie|g|Gr,En|vi,pl|2|Sunny and snug with a vintage sparkle.
+emilia|g|La,It|el,so|4|Gentle and elegant, loved across Europe.
+ida|g|Ge,Sk|vi,sh|2|Short, bright and a little old-fashioned.
+elin|g|Sk,Gr|so,sh|2|Soft and bright, a Nordic favourite.
+liv|g|Sk|sh,so|1|Short and full of life, a Nordic gem.
+iris|g|Gr|na,el|2|Flower-bright and rainbow-soft, a lovely mythic name.
+elise|g|Fr,Ge|el,so|2|Light and graceful with a classic ring.
+ingrid|g|Sk|cl,st|2|Strong and gentle with a Nordic backbone.
+hanna|g|He,Sk|sh,so|2|Gentle and grace-filled, a warm Nordic favourite.
+leia|g|He,Ot|li,so|2|Soft and storybook-bright with a star-struck charm.
+melissa|g|Gr|so,cl|3|Honey-sweet and friendly, a classic with a golden glow.
+celine|g|La,Fr|el,so|2|Heavenly and graceful with a French polish.|Céline
+jasmine|g|Ar,En|na,el|2|Sweet and floral with a soft, lovely scent.
+elina|g|Gr,Sk|so,el|3|Bright and gentle with a Nordic lilt.
+frida|g|Ge,Sk|so,li|2|Peaceful and creative with an artist's spark.
+sally|g|He,En|pl,vi|2|Cheerful and old-fashioned, a pocket-sized charmer.
+mira|g|La,Sl|so,sh|2|Bright and peaceful, a short and lovely name.
+juliana|g|La|el,so|4|Graceful and bright with a Latin lilt.
+camila|g|La,Sp|el,so|3|Graceful and warm, a Latin favourite.
+jessica|g|He,En|cl,so|3|Friendly and bright with a Shakespearean start.
+cleo|g|Gr|sh,pl|2|Short, glorious and full of personality.
+julie|g|La,Fr|cl,so|2|Light and sweet, a happy classic.
+larissa|g|Gr|el,so|3|Cheerful and graceful with an ancient feel.
+emmy|g|Ge|pl,sh|2|Sweet and sparky with a warm, retro charm.
+vanessa|g|Gr,En|el,cl|3|Smooth and stylish with a butterfly's grace.
+sofie|g|Gr,Sk|so,el|2|Soft and wise, a Nordic favourite.
+gabriela|g|He,Pt|el,so|4|Strong and graceful, a Latin favourite.
+giulia|g|La,It|so,el|3|Bright and graceful, the Italian Julia.
+patricia|g|La|cl,el|3|Noble and classic with Tricia or Patty close by.
+melina|g|Gr|so,el|3|Soft and honey-sweet with a gentle sound.
+elsie|g|Sc,He|vi,pl|2|Cheerful and cosy with a vintage glow.
+hailey|g|En|mo,pl|2|Sunny and breezy, easy to love.
+millie|g|Ge,En|pl,vi|2|Cheerful and cosy with a retro charm.
+victoria|g|La|ro,cl|4|Triumphant and regal with Tori or Vicky as pet names.
+eva|g|He,La|sh,cl|2|Simple and elegant, a timeless favourite.
+mariana|g|He,Pt|el,so|4|Graceful and warm, a Latin favourite.
+adriana|g|La,It|el,so|4|Smooth and elegant with Latin warmth.
+lisa|g|He,En|sh,cl|2|Light, friendly and well loved.
+camilla|g|La,It|el,ro|3|Graceful and warm with a Roman heritage.
+esther|g|He|bi,vi|2|Starry and brave with a biblical heritage.
+lea|g|He|sh,so|2|Short and gentle, a quiet classic.
+maryam|g|Ar,He|cl,so|2|A name of deep tradition and gentle grace.
+natalia|g|La,Sl|cl,so|4|Warm and festive, born on a happy day.
+zoey|g|Gr,En|pl,sh|2|Lively and bright, full of life.
+luciana|g|La,It|el,so|4|Light-filled and graceful with Italian warmth.
+bella|g|It|el,pl|2|Beautiful and bright, a name that says it all.
+chiara|g|It,La|el,so|3|Clear and luminous, a lovely Italian name.
+penny|g|Gr,En|pl,vi|2|Cheerful and bright, small but valuable.
+antonia|g|La|el,cl|4|Graceful and strong, a Roman classic.
+aya|g|Ar,Ja|sh,so|2|Short and bright, loved in many cultures.
+daniela|g|He|cl,so|4|Warm and graceful, the feminine Daniel.
+noemi|g|He,It|so,bi|3|Gentle and pleasant with a biblical heritage.
+eliana|g|He|so,el|4|Bright and gentle, a flowing name.
+isabela|g|He,Pt|el,so|4|Graceful and warm, a Brazilian favourite.
+marie|g|He,Fr|cl,so|2|Timeless and gentle, a French and Nordic classic.
+caroline|g|Ge,Fr|cl,el|3|Elegant and warm with Carrie or Caro close by.
+martina|g|La,It|cl,so|3|Warm and spirited, a European classic.
+ayla|g|Ar,En|so,mo|2|Soft and bright with a moonlit glow.
+carla|g|Ge,It|cl,sh|2|Strong and sunny, a Latin favourite.
+arianna|g|Gr,It|el,my|4|Graceful and mythic, with a legendary thread.
+belle|g|Fr|el,sh|1|Beautiful and bright, a fairy-tale favourite.
+evelina|g|He,It|el,so|4|Bright and soft with a lyrical sound.
+lina|g|Ar,La|sh,so|2|Short, gentle and loved across cultures.
+lara|g|La,Sl|sh,so|2|Light and cheerful with a cheerful ring.
+mariam|g|Ar,He|cl,so|3|A name of deep tradition and gentle grace.
+annie|g|He,En|pl,vi|2|Warm and sunny with a storybook feel.
+isabel|g|He,Sp|cl,el|3|Graceful and classic with Izzy or Bel as pet names.
+alba|g|La,Sp|sh,el|2|Dawn-bright and soft, short and lovely.
+ruth|g|He|bi,vi|1|Gentle and loyal with a vintage glow.
+sandra|g|Gr,It|cl,so|2|Friendly and steady, a mid-century favourite.
+alessandra|g|Gr,It|el,lo|4|Strong and graceful, the Italian Alexandra.
+sabrina|g|Ce,En|el,so|3|River-bright and graceful with a storybook air.
+erica|g|Sk,En|cl,so|3|Friendly and strong, a quiet classic.
+isadora|g|Gr,Sp|el,li|4|Artistic and graceful, a gift of the goddess.
+monica|g|La,Gr|cl,so|3|Wise and warm with a classic feel.
+milena|g|Sl|so,el|3|Dear and gracious, a Slavic favourite.
+tatiana|g|Sl,La|el,cl|4|Elegant and wintry with a Russian flair.
+rita|g|Gr,It|sh,vi|2|Short, bright and full of sparkle.
+barbara|g|Gr,La|cl,vi|3|Friendly and old-fashioned with a pearly feel.
+rebeca|g|He,Pt|bi,so|3|Warm and kind, a Latin spelling.
+lorena|g|La,Sp|el,so|3|Smooth and graceful with a Latin lilt.
+maja|g|Sk,La|sh,so|2|Short, bright and loved across northern Europe.
+freja|g|Sk|my,so|2|A Norse goddess's name, gentle and strong.
+linnea|g|Sk|na,so|3|Flower-soft and Nordic, named for a little blossom.
+ines|g|Gr,Pt|sh,so|2|Pure and gentle, a lovely Iberian name.|Inês
+klara|g|La,Sk|cl,so|2|Bright and clear with a Nordic charm.
+marta|g|Ar,He|cl,so|2|Steady and warm, a quiet classic.
+fernanda|g|Ge,Pt|el,st|3|Bold and graceful, a Latin favourite.
+nathalie|g|La,Fr|el,so|3|Graceful and classic, born on a festive day.
+evie|g|He,En|pl,so|2|Bright and bouncy, a cheerful little name.
+sophie|g|Gr,Fr|cl,el|2|Wise and friendly, a timeless favourite.
+leticia|g|La,Pt|el,so|3|Joyful and graceful, a Latin favourite.|Letícia
+sienna|g|It|el,so|3|Warm and golden, named for an Italian city.
+luana|g|Ge,Pt|so,el|3|Soft and flowing with a warm sound.
+scarlett|g|En|el,li|2|Bold and rich, a name with real flair.
+elizabeth|g|He|cl,ro|4|Regal and timeless with Ellie, Beth and Libby for every day.
+beatriz|g|La,Pt|el,so|3|Bright and graceful, a Latin favourite.
+madison|g|En|mo,so|3|Easy and cheerful with a modern surname ring.
+karla|g|Ge|cl,sh|2|Strong and bright, a short and spirited name.
+matilde|g|Ge,It|cl,st|3|Strong and warm, a lovely Latin spelling.
+lola|g|Sp|pl,sh|2|Short, bright and full of mischief.
+esme|g|Fr|el,so|1|Soft and esteemed, a gentle favourite.|Esmé
+eliza|g|He,En|cl,so|3|Gentle and graceful, a storybook favourite.
+aria|g|It|so,el|3|Musical and light, a name like a melody.
+holly|g|En|na,so|2|Bright and cheerful, a winter-berry favourite.
+addison|g|En|mo,so|3|Smooth and friendly with a surname ring.
+lillian|g|La,En|el,cl|3|Gentle and flowery with a classic feel.
+natalie|g|La|cl,so|3|Warm and graceful, a classic with a festive feel.
+aubrey|g|Ge,En|el,so|2|Smooth and elegant with a silvery ring.
+brooklyn|g|En|mo,pl|2|Urban and cool with a lively city feel.
+lottie|g|Ge,En|pl,vi|2|Cheerful and cuddly with a vintage glow.
+summer|g|En|na,so|2|Sunny and warm, a season in a name.
+gianna|g|He,It|el,so|3|Graceful and warm with Italian charm.
+amber|g|Ar,En|na,so|2|Warm and golden with a glowing feel.
+gracie|g|La,En|pl,so|2|Sweet, lovely and full of charm.
+audrey|g|En|el,vi|2|Elegant and strong with a classic-film glow.
+arabella|g|La,En|el,ro|4|Graceful and storybook-bright, with Bella as a pet name.
+savannah|g|En,Sp|na,so|3|Wide and warm, like a golden plain.
+claire|g|La,Fr|cl,el|1|Clear and bright, simple and elegant.
+renata|g|La,Sl|el,so|3|Reborn and graceful with a European charm.
+samantha|g|He,En|cl,pl|3|Friendly and cheerful with Sam or Sammy close by.
+hallie|g|En|pl,so|2|Sunny and bright, a friendly short pick.
+aaliyah|g|Ar|el,so|3|Lofty and graceful, a name of quiet strength.
+annabelle|g|En,La|el,so|3|Sweet and graceful with a bell-like ring.
+nancy|g|He,En|vi,pl|2|Cheerful and warm, a friendly classic.
+paisley|g|Sc,Ce|mo,pl|2|Patterned and playful with a Scottish heritage.
+simone|g|He,Fr|el,so|2|Smooth and thoughtful with a French polish.
+leonora|g|Gr,It|el,li|4|Bright and bold, a graceful favourite.
+delilah|g|He|el,so|3|Soft and soulful with a musical lilt.
+jaqueline|g|He,Fr|cl,el|3|Graceful and warm, a French favourite.
+madelyn|g|He,En|el,so|3|Soft and graceful with a gentle rhythm.
+sadie|g|He,En|pl,vi|2|Bright and cheerful with a vintage sparkle.
+kennedy|g|Ir,Ce|mo,st|3|Confident and bright with a famous surname.
+ariana|g|Gr,It|my,el|4|Graceful and musical with a mythic glow.
+robyn|g|En,Ge|na,pl|2|Cheerful and bright, a little bird of a name.
+skylar|g|En,Ge|mo,na|2|Open and breezy with a wide-sky feel.
+nevaeh|g|En|mo,so|3|Dreamy and soft, heaven spelled backwards.
+autumn|g|En|na,so|2|Warm and golden, a season of colour.
+lexi|g|Gr,En|pl,sh|2|Sparky, short and instantly friendly.
+martha|g|He|cl,vi|2|Steady and warm with a comfy, old-school charm.
+mabel|g|La,En|vi,pl|2|Lovely and cheerful with a vintage glow.
+serenity|g|La,En|so,mo|4|Calm and peaceful, a name like a deep breath.
+heidi|g|Ge|pl,so|2|Cheerful and wholesome, an alpine storybook name.
+megan|g|We,Ce|so,cl|2|Friendly and bright, a gentle Welsh favourite.
+kaylee|g|En|mo,pl|2|Light and cheerful, easy to say.
+lyla|g|Ar,En|so,mo|2|Soft and dreamy, a night-time favourite.
+mathilde|g|Ge,Fr|el,st|2|Strong and graceful with a French polish.
+peyton|g|En|mo,st|2|Confident and sporty with a modern surname ring.
+lydia|g|Gr,En|cl,li|3|Warm and literary with a classic ring.
+madeline|g|He,Fr|el,so|3|Graceful and storybook-soft, a French favourite.
+piper|g|En|mo,pl|2|Musical and lively, a piper's tune in a name.
+fatima|g|Ar|cl,so|3|Radiant and treasured, a name of deep tradition.
+lacey|g|Fr,En|pl,el|2|Delicate and sweet with a dainty feel.
+maddison|g|En|mo,so|3|Easy and friendly with a modern surname ring.
+eloise|g|Fr,Ge|el,li|3|Graceful and storybook-bright with a French lilt.|Éloïse
+cora|g|Gr,En|vi,so|2|Soft and sweet with a vintage charm.
+josephine|g|He,Fr|cl,el|3|Warm and graceful with Josie or Jo as nicknames.
+melanie|g|Gr|cl,so|3|Smooth and friendly with a classic ring.
+everly|g|En|mo,so|3|Soft and flowing, a modern favourite.
+mackenzie|g|Sc,Ce|mo,pl|3|Bright and bold with a Highland heritage.
+vivian|g|La|vi,el|3|Lively and graceful with a vintage glow.
+ashley|g|En|mo,so|2|Easygoing and bright with a woodland feel.
+olive|g|La,En|na,vi|2|Calm and peaceful, a vintage favourite.
+adeline|g|Ge,Fr|el,vi|3|Noble and graceful, a lovely vintage pick.
+kylie|g|En|mo,pl|2|Sunny and bright, a cheerful favourite.
+katherine|g|Gr,En|cl,ro|3|Pure and classic with Kate, Katie and Kit close by.
+jade|g|Sp,En|na,sh|1|Cool and precious, a gemstone name.
+brianna|g|Ir,Ce|mo,so|3|Strong and bright with an Irish heritage.
+liliana|g|La|el,so|4|Gentle and flowery, a Latin favourite.
+alexa|g|Gr|mo,sh|3|Bright and modern, short and friendly.
+elodie|g|Fr,Ge|el,so|3|Graceful and gentle, a French favourite.|Élodie
+rylee|g|En|mo,pl|2|Easygoing and cheerful, a modern pick.
+mollie|g|Ir,En|pl,vi|2|Cheerful and cosy, a friendly favourite.
+faith|g|En|so,vi|1|Hopeful and steady, a virtue name.
+hadley|g|En|mo,na|2|Easygoing and fresh with a meadow feel.
+aubree|g|En|mo,el|2|Smooth and stylish with a soft sound.
+brielle|g|Fr,He|el,so|2|Graceful and strong with a French lilt.
+leilani|g|Ot|na,el|3|Heavenly and floral, a Hawaiian flower-wreath name.
+khloe|g|Gr|mo,so|2|Green and fresh, a stylish spelling.
+alyssa|g|Gr,En|el,so|3|Bright and graceful, a meadow-flower favourite.
+felicity|g|La,En|vi,so|4|Joyful and lucky with a classic feel.
+bethany|g|He|bi,so|3|Gentle and warm with a biblical village.
+alexis|g|Gr|mo,sh|3|Smooth, modern and easy to love.
+skye|g|Sc,Ce|na,sh|1|Wide and wild, an island of a name.
+amy|g|La,Fr|sh,so|2|Short, friendly and well loved.
+alexandra|g|Gr|ro,el|4|Strong and graceful with Alex or Lexi on hand.
+mary|g|He|cl,bi|2|The timeless one, gentle and enduring.
+myla|g|En|mo,so|2|Soft and bright with a gentle sound.
+tilly|g|Ge,En|pl,vi|2|Happy and bright with a vintage twinkle.
+lyra|g|Gr|li,my|2|Musical and starry, a name from the night sky.
+katie|g|Gr,En|pl,sh|2|Cheerful and friendly, an easy classic.
+anaya|g|In,He|so,el|3|Gentle and graceful, loved across cultures.
+melody|g|Gr,En|so,pl|3|Musical and sweet, a happy little tune.
+mya|g|Ot|sh,so|2|Short, soft and sweet.
+zainab|g|Ar|cl,el|2|Fragrant and graceful, a name of deep tradition.
+paige|g|En|so,li|1|Bookish and bright with a gentle feel.
+margaret|g|Gr,En|cl,vi|3|Pearl-bright and classic with Maggie and Meg close by.
+amaya|g|Ot,Sp|so,el|3|Gentle and flowing, a night-rain favourite.
+kayla|g|En|mo,so|2|Light and friendly, a popular modern pick.
+kimberly|g|En|mo,so|3|Sunny and sweet with a classic feel.
+sydney|g|En,Fr|mo,so|2|Smooth and breezy with a city-by-the-sea feel.
+zahra|g|Ar|el,so|2|Radiant and bright, a name of deep tradition.
+lauren|g|La,En|cl,so|2|Laurel-bright and friendly, an easy classic.
+valeria|g|La|el,so|4|Strong and graceful with a Latin glow.
+valerie|g|La,Fr|cl,el|3|Strong and smooth with a French polish.
+rosa|g|La,It|na,cl|2|Rose-soft and warm, a lovely classic.
+trinity|g|La,En|mo,so|3|Graceful and meaningful, a name of three.
+jocelyn|g|Ge,En|el,so|3|Friendly and graceful with a lyrical sound.
+arya|g|In,Ot|st,so|2|Noble and strong with a storybook spark.
+lillie|g|La,En|na,so|2|Fresh and sweet, a flower-bright pick.
+josie|g|He,En|pl,so|2|Cheerful and friendly, a little ray of sunshine.
+lena|g|Gr,Sk|sh,so|2|Short and light, a gentle European favourite.
+adalyn|g|Ge,En|el,so|3|Noble and graceful with a soft sound.
+makayla|g|En|mo,so|3|Light and friendly, a lively modern pick.
+alina|g|Sl,Ar|so,el|3|Bright and gentle with a lyrical sound.
+aliyah|g|Ar,He|el,so|3|Lofty and graceful, a name of quiet strength.
+norah|g|La,Ir|cl,so|2|Honourable and bright with a classic feel.
+keira|g|Ir,Ce|so,el|2|Dark and delicate with an Irish lilt.
+payton|g|En|mo,pl|2|Sporty and bright with a surname ring.
+rachel|g|He|bi,cl|2|Gentle and kind, a timeless biblical favourite.
+khadija|g|Ar|cl,el|3|Trusted and graceful, a name of deep tradition.
+genevieve|g|Ce,Fr|el,lo|3|Graceful and storybook-soft with a French polish.|Geneviève
+annabel|g|En,La|el,so|3|Sweet and graceful with a gentle ring.
+mariah|g|He|so,el|3|Gentle and graceful, a musical name.
+alaina|g|Ge,Fr|el,so|3|Bright and gentle, an easy-flowing name.
+ryleigh|g|En|mo,pl|2|Lively and bright, a modern favourite.
+alana|g|Ce,Ir|so,el|3|Bright and gentle with an Irish heart.
+callie|g|Gr,En|pl,so|2|Beautiful and bright, a cheerful short pick.
+elliana|g|He,En|so,el|4|Soft and graceful, an easy-flowing name.
+kendall|g|En|mo,pl|2|Easygoing and cool with a valley feel.
+lainey|g|En,Fr|pl,so|2|Sweet and sparky, a cheerful short form.
+anastasia|g|Gr,Sl|el,ro|4|Resurrection and grace, a stately storybook name.
+laila|g|Ar|so,el|2|Night-soft and dreamy, loved in many cultures.
+juliette|g|La,Fr|el,li|3|Romantic and stylish with a French polish.
+angelina|g|Gr,It|so,el|4|Angelic and sweet with Italian charm.
+indie|g|En|mo,pl|2|Free-spirited and cool with a musical edge.
+lilah|g|He,Ar|so,sh|2|Soft and dreamy, a night-time favourite.
+harmony|g|Gr,En|so,mo|3|Peaceful and musical, a name that sings.
+lila|g|Ar,In|so,sh|2|Short, soft and playful.
+maggie|g|Gr,En|pl,vi|2|Warm and cheerful with a pearly glow.
+libby|g|He,En|pl,vi|2|Happy and bouncy, a cuddly short form.
+skyla|g|En|mo,so|2|Open and airy with a wide-sky feel.
+zoya|g|Sl,Ar|so,el|2|Full of life and sparkle, a lovely rare pick.
+india|g|En|el,mo|3|Warm and colourful with a far-off feel.
+destiny|g|La,En|mo,el|3|Bold and hopeful, a name with a big promise.
+catherine|g|Gr,Fr|cl,ro|3|Pure and regal with a timeless feel.
+maia|g|Gr,La|my,so|2|Soft and starry, a goddess of spring.
+madeleine|g|He,Fr|el,so|3|Graceful and storybook-soft with a French charm.
+lexie|g|Gr,En|pl,sh|2|Sparky and short, a friendly nickname name.
+alisha|g|Ge,Ar|mo,so|3|Noble and graceful with a soft sound.
+catalina|g|Gr,Sp|el,so|4|Pure and graceful with a Latin lilt.
+remi|g|La,Fr|sh,so|2|Light and breezy with a French accent.|Rémi
+aurelia|g|La|el,ro|4|Golden and graceful with an ancient glow.
+viktoria|g|La,Sk|ro,cl|4|Triumphant and regal with a Nordic spelling.
+caitlin|g|Ir,Gr|cl,so|2|Pure and friendly with an Irish heritage.
+everleigh|g|En|mo,so|3|Soft and flowing, a modern favourite.
+amina|g|Ar|so,el|3|Trustworthy and gentle, a name of deep tradition.
+angela|g|Gr|cl,so|3|Heavenly and kind, a timeless favourite.
+june|g|La,En|na,vi|1|Fresh, sunny and short, a summer-bright pick.
+teagan|g|Ir,Ce|mo,so|2|Easygoing and bright with an Irish lilt.
+gemma|g|La,It|el,so|2|Precious and bright, a jewel of a name.
+rosalie|g|La,Fr|vi,el|3|Rose-soft and graceful with a vintage glow.
+tabitha|g|He|vi,pl|3|Cheerful and quirky with a storybook charm.
+ayesha|g|Ar|cl,so|3|Lively and loved, a name of deep tradition.
+aleena|g|Ar,En|so,el|3|Gentle and graceful with a lyrical sound.
+hattie|g|Ge,En|vi,pl|2|Happy and snug with a vintage twinkle.
+noelle|g|La,Fr|so,el|2|Warm and festive, born at Christmas time.
+michelle|g|He,Fr|cl,el|2|Warm and friendly with a French polish.
+adelyn|g|Ge,En|el,so|3|Noble and soft, an easy-flowing name.
+alayna|g|Ge,En|so,el|3|Bright and gentle with a lyrical ring.
+diana|g|La|ro,my|3|Moonlit and regal with a goddess's grace.
+georgina|g|Gr,En|cl,el|3|Warm and spirited with Georgie or Gina close by.
+emmie|g|Ge|pl,sh|2|Sweet and sparky, a small bright name.
+evangeline|g|Gr|li,el|4|Bearer of good news, a graceful storybook name.
+jayla|g|En|mo,so|2|Light and bright, a friendly modern pick.
+alivia|g|La|so,el|4|Soft and graceful, an easy-flowing name.
+gabrielle|g|He,Fr|el,so|3|Strong and graceful with a French polish.
+talia|g|He,Gr|so,el|3|Gentle and bright, a dew-soft favourite.
+fiona|g|Ce,Sc|el,so|3|Fair and graceful with a Highland charm.
+tessa|g|Gr,En|pl,so|2|Bright and cheerful, a friendly short pick.
+lana|g|Ce,Sl|sh,so|2|Soft and short, a gentle favourite.
+vivienne|g|La,Fr|el,vi|3|Lively and graceful with a French flair.
+elaine|g|Gr,Fr|li,el|2|Bright and graceful with an Arthurian glow.
+faye|g|Fr,En|el,sh|1|Fairy-light and bright, short and lovely.
+raya|g|Ar,He|so,sh|2|Soft and friendly with a lovely rare feel.
+ariella|g|He|el,so|4|Lioness of strength with a graceful sound.
+izabella|g|He,Sl|el,so|4|Graceful and warm with a modern spelling.
+miley|g|En|pl,mo|2|Cheerful and bubbly with a pop-star spark.
+kaitlyn|g|Ir,Gr|mo,so|2|Pure and friendly with a lively spelling.
+tia|g|Sp,Gr|sh,so|2|Short, sweet and friendly.
+selena|g|Gr,La|so,el|3|Moon-soft and graceful with a gentle glow.
+alexandria|g|Gr|ro,lo|5|Grand and graceful, with Alex or Lexie as nicknames.
+april|g|La,En|na,so|2|Fresh and sunny, a spring-bright month.
+kiara|g|It,Ot|so,el|3|Bright and graceful, a lovely modern choice.
+alaia|g|Ar,Ot|so,el|3|Soft and lyrical, a breezy rare pick.
+nyla|g|Ar,Af|so,mo|2|Soft and bright with a river-gentle feel.
