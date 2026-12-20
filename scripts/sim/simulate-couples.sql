@@ -1,6 +1,6 @@
 -- Couples simulation against public.suggest_names. Driven by scripts/simulate-couples.sh.
 -- Everything runs inside one transaction that is rolled back, so the database is left untouched.
--- psql variables: couples, overlaps, like_rate, noise, seed, genders, variants, batch, max_swipes
+-- psql variables: couples, overlaps, like_rate, noise, seed, genders, markets, variants, batch, max_swipes
 \set ON_ERROR_STOP on
 \pset footer off
 begin;
@@ -9,18 +9,20 @@ set local client_min_messages = warning;
 select setseed(:'seed'::float8);
 select set_config('sim.couples', :'couples', true), set_config('sim.overlaps', :'overlaps', true),
        set_config('sim.like_rate', :'like_rate', true), set_config('sim.noise', :'noise', true),
-       set_config('sim.genders', :'genders', true), set_config('sim.variants', :'variants', true),
+       set_config('sim.genders', :'genders', true), set_config('sim.markets', :'markets', true), set_config('sim.variants', :'variants', true),
        set_config('sim.batch', :'batch', true), set_config('sim.max_swipes', :'max_swipes', true) \gset
 
 -- Control deck: unswiped names in random order, no taste ranking at all.
 create function pg_temp.sim_random_deck(p_n int) returns table (id bigint) language sql as $$
   select nm.id from public.names nm
-  join (select n.genders from public.nursery_members m join public.nurseries n on n.id = m.nursery_id
+  join (select n.genders, n.markets from public.nursery_members m join public.nurseries n on n.id = m.nursery_id
         where m.user_id = auth.uid()) q on nm.gender = any (q.genders)
   where not exists (select 1 from public.swipes s where s.user_id = auth.uid() and s.name_id = nm.id)
+    and (cardinality(q.markets) = 0 or public.name_allowed_in_markets(nm.id, q.markets))
   order by random() limit p_n $$;
 
 create temp table sim_taste (ov numeric, couple int, partner int, name_id bigint, likes boolean);
+create index sim_taste_idx on sim_taste (ov, couple, partner, name_id); -- looked up on every swipe
 create temp table sim_res (ov numeric, variant text, couple int, swipes int, first_match int,
   m50 int, m100 int, m200 int, matches int, ceiling int, dry_a int, dry_b int, dup_offers int,
   offered_a int, offered_b int);
@@ -68,6 +70,7 @@ end $$;
 create function pg_temp.run_couple(p_ov numeric, p_variant text, p_fn text, p_couple int) returns void language plpgsql as $$
 declare
   v_genders text[] := string_to_array(current_setting('sim.genders'), ',');
+  v_markets text[] := case when current_setting('sim.markets') = '' then '{}' else string_to_array(current_setting('sim.markets'), ',') end;
   v_batch int := current_setting('sim.batch')::int;
   v_max int := current_setting('sim.max_swipes')::int;
   v_nursery uuid := gen_random_uuid();
@@ -80,7 +83,7 @@ declare
   v_ids bigint[]; v_id bigint; p int; v_like boolean; v_dups int;
 begin
   insert into auth.users (id, email) values (v_u[1], 'sim-a-' || v_u[1] || '@sim.local'), (v_u[2], 'sim-b-' || v_u[2] || '@sim.local');
-  insert into public.nurseries (id, invite_code, genders, created_by) values (v_nursery, 'SIM-' || v_nursery, v_genders, v_u[1]);
+  insert into public.nurseries (id, invite_code, genders, markets, created_by) values (v_nursery, 'SIM-' || v_nursery, v_genders, v_markets, v_u[1]);
   insert into public.nursery_members (nursery_id, user_id) values (v_nursery, v_u[1]), (v_nursery, v_u[2]);
   create temp table if not exists sim_offered (partner int, name_id bigint) on commit drop;
   truncate sim_offered;
@@ -126,7 +129,7 @@ begin
       foreach v_pair in array string_to_array(current_setting('sim.variants'), ',') loop
         v_label := split_part(v_pair, '=', 1);
         v_fn := case when v_pair = 'random=random' then 'pg_temp.sim_random_deck' else split_part(v_pair, '=', 2) end;
-        if v_fn !~ '^(pg_temp|public)\.[a-z_][a-z_0-9]*$' then raise exception 'Bad variant function: %', v_fn; end if;
+        if v_fn !~ '^(pg_temp|public|sim)\.[a-z_][a-z_0-9]*$' then raise exception 'Bad variant function: %', v_fn; end if;
         perform pg_temp.run_couple(v_ov, v_label, v_fn, v_couple);
       end loop;
     end loop;
@@ -136,7 +139,7 @@ end $$;
 \echo
 \echo '== Settings =='
 select :'couples' as couples_per_cell, :'overlaps' as taste_overlap, :'like_rate' as like_rate, :'noise' as noise,
-       :'genders' as nursery_genders, :'batch' as batch_size, :'seed' as seed;
+       :'genders' as nursery_genders, nullif(:'markets', '') as nursery_markets, :'batch' as batch_size, :'seed' as seed;
 
 \echo
 \echo '== Results (swipes are both partners combined; "first match" counts only couples that matched) =='
@@ -153,7 +156,8 @@ from sim_res group by ov, variant order by ov, variant;
 \echo
 \echo '== Deck target: at least 1,000 names per partner (one gender, all origins) =='
 select g.gender, count(*) as names_in_db,
-       case when count(*) >= 1000 then 'PASS' else 'FAIL' end as "target >= 1000"
+       case when g.gender = 'neutral' then 'n/a (the target is for a boy or girl deck; neutral names are an add-on)'
+            when count(*) >= 1000 then 'PASS' else 'FAIL' end as "target >= 1000"
 from public.names n cross join lateral (select n.gender) g group by g.gender order by g.gender;
 select count(*) as names_in_db_total from public.names;
 select variant, min(least(offered_a, offered_b)) as "fewest distinct names offered to a partner"
