@@ -394,6 +394,44 @@ await step('shortlist_scores exposes only the caller\'s own numbers (no partner 
   const keys = Object.keys(r.json[0]).sort().join(',')
   expect(keys === 'combined_rank,gender,meaning,my_elo,my_position,name,name_id', `unexpected columns: ${keys}`)
 })
+// ---- likes and dislikes screen (live database: the trigger and cascades do the removing) ----
+const flipName = [...aLiked].sort()[0]
+await step('A: Likes screen shows exactly A\'s likes, and nothing from B', async () => {
+  await dismissDialog(A.page)
+  await tab(A.page, 'Likes').click()
+  await A.page.getByRole('heading', { name: 'Likes and dislikes', level: 1 }).waitFor()
+  await A.page.locator('ul > li h2').first().waitFor({ timeout: 15000 })
+  await sleep(1000)
+  const got = (await A.page.locator('ul > li h2').allInnerTexts()).map((t) => nameOf(t.trim())).sort()
+  expect(JSON.stringify(got) === JSON.stringify([...aLiked].sort()), `shows [${got.join(', ')}], expected [${[...aLiked].sort().join(', ')}]`)
+  const body = await A.page.evaluate(() => document.body.innerText)
+  expect(!/Split|Rejected/.test(body), 'screen mentions Split or Rejected')
+})
+await step('A: flipping a Match asks first; cancelling changes nothing', async () => {
+  await A.page.getByRole('button', { name: `Change to dislike: ${flipName}` }).click()
+  const dlg = A.page.getByRole('alertdialog')
+  await dlg.waitFor()
+  expect(/shortlist for both of you/.test(await dlg.innerText()), 'warning text missing')
+  await A.page.getByRole('button', { name: 'Keep it as a like' }).click()
+  const r = await apiFetch(A.page, '/rest/v1/matches?select=name_id', { token: sessA.access_token })
+  expect(Array.isArray(r.json) && r.json.length === aLiked.size, `matches after cancel: ${r.json?.length}, expected ${aLiked.size}`)
+})
+await step('A: confirming removes the match for both partners; B\'s own swipes are untouched', async () => {
+  await A.page.getByRole('button', { name: `Change to dislike: ${flipName}` }).click()
+  await A.page.getByRole('alertdialog').waitFor()
+  await A.page.getByRole('button', { name: 'Remove match' }).click()
+  await A.page.getByRole('button', { name: new RegExp(`^Likes \\(${aLiked.size - 1}\\)`) }).waitFor({ timeout: 15000 })
+  const nm = await apiFetch(B.page, `/rest/v1/names?select=id&name=eq.${encodeURIComponent(flipName)}`, { token: sessB.access_token })
+  const flipId = nm.json[0].id
+  const m = await apiFetch(B.page, '/rest/v1/matches?select=name_id', { token: sessB.access_token })
+  expect(m.json.length === aLiked.size - 1 && !m.json.some((x) => x.name_id === flipId), `B still sees ${m.json.length} matches, including the flipped one: ${m.json.some((x) => x.name_id === flipId)}`)
+  const rk = await apiFetch(A.page, `/rest/v1/rankings?select=name_id&name_id=eq.${flipId}`, { token: sessA.access_token })
+  const du = await apiFetch(A.page, '/rest/v1/duels?select=winner_name_id,loser_name_id', { token: sessA.access_token })
+  expect(rk.json.length === 0, `ranking for the removed match remains: ${JSON.stringify(rk.json)}`)
+  expect(!du.json.some((d) => d.winner_name_id === flipId || d.loser_name_id === flipId), 'a duel for the removed match remains')
+  const bs = await apiFetch(B.page, '/rest/v1/swipes?select=name_id', { token: sessB.access_token })
+  expect(bs.json.length === bSeen.length && bs.json.some((x) => x.name_id === flipId), 'B\'s swipes changed')
+})
 await step('no console errors on either side', async () => {
   const e = [...A.errors, ...B.errors]
   expect(e.length === 0, e.slice(0, 2).join(' | '))

@@ -288,7 +288,7 @@ for (const vp of VIEWPORTS) {
     const gapsSwipe = await focusIndicatorGaps(page, 8)
     c('swipe focus indicators visible', gapsSwipe.length === 0, gapsSwipe.join('; '))
 
-    const names = ['Swipe', 'Matches', 'Shortlist', 'Settings']
+    const names = ['Swipe', 'Matches', 'Shortlist', 'Likes', 'Settings']
     for (const n of names) {
       await tab(page, n).click()
       await page.waitForTimeout(250)
@@ -729,6 +729,67 @@ for (const vp of VIEWPORTS) {
   })
 
   // ============ 10. sign out / other user ============
+  // ============ 12. Likes and dislikes ============
+  await scenario(`likes-screen ${tag}`, vp, async ({ page, mock, c }) => {
+    const { a, b, nid } = await seedCouple(mock, { surname: 'Smith' })
+    const mine = (id) => mock.state.swipes.find((x) => x.user_id === a.id && x.name_id === id)
+    for (const [id, liked] of [[1, true], [2, true], [5, true], [6, false], [8, false]]) mock.state.swipes.push({ user_id: a.id, name_id: id, liked })
+    // The partner's swipes: a like that makes Name1 a Match, a dislike and a like that I must never see.
+    for (const [id, liked] of [[1, true], [6, false], [7, true]]) mock.state.swipes.push({ user_id: b.id, name_id: id, liked })
+    mock.addMatch(nid, 1)
+    mock.state.rankings.push({ nursery_id: nid, user_id: a.id, name_id: 1, position: 0 })
+    await goto(page)
+    await signIn(page, 'a@x.test')
+    await tab(page, 'Likes').click()
+    await page.getByRole('heading', { name: 'Likes and dislikes', level: 1 }).waitFor()
+    await page.getByRole('heading', { name: 'Name2 Smith' }).waitFor()
+    c('Likes tab lists my likes with counts', (await page.getByRole('button', { name: /^Likes \(3\)/ }).count()) === 1 && (await page.getByRole('button', { name: /^Dislikes \(2\)/ }).count()) === 1)
+    c('Likes lists exactly my likes (Name1, Name2, Name5)', (await page.getByRole('heading', { level: 2 }).allInnerTexts()).sort().join('|') === 'Name1 Smith|Name2 Smith|Name5 Smith', (await page.getByRole('heading', { level: 2 }).allInnerTexts()).join('|'))
+    c('a Match is marked as a Match', (await page.getByText('Match', { exact: true }).count()) === 1)
+    const body = await page.evaluate(() => document.body.innerText)
+    c('no partner data: nothing about Bob, Name7, Split or Rejected', !/Bob|Name7|Split|Rejected/.test(body), body.replace(/\s+/g, ' ').slice(0, 100))
+    c('likes screen: no horizontal scroll', await noHScroll(page))
+    const small = await smallTargets(page)
+    c('likes screen: touch targets >= 44px', small.length === 0, small.join('; '))
+
+    // Flip a plain like: no confirmation.
+    await page.getByRole('button', { name: 'Change to dislike: Name2' }).click()
+    await page.getByRole('button', { name: /^Likes \(2\)/ }).waitFor()
+    c('flipping a plain like asks nothing and saves a dislike', !mine(2).liked && (await page.getByRole('alertdialog').count()) === 0)
+    await page.getByRole('button', { name: /^Dislikes/ }).click()
+    await page.getByRole('heading', { name: 'Name2 Smith' }).waitFor()
+    c('the flipped name now shows under Dislikes (3)', (await page.getByRole('button', { name: /^Dislikes \(3\)/ }).count()) === 1)
+    await page.getByRole('button', { name: 'Change to like: Name2' }).click()
+    await page.getByRole('button', { name: /^Dislikes \(2\)/ }).waitFor()
+    c('a dislike flips back to a like', mine(2).liked === true)
+    await page.getByRole('group', { name: 'Show' }).getByRole('button', { name: /^Likes/ }).click()
+
+    // Flip a Match: confirmation first; cancel keeps everything.
+    await page.getByRole('button', { name: 'Change to dislike: Name1' }).click()
+    const dlg = page.getByRole('alertdialog')
+    await dlg.waitFor()
+    const txt = await dlg.innerText()
+    c('flipping a Match asks first and warns about the shortlist and that the partner is not told', /Remove this match/.test(txt) && /shortlist for both of you/.test(txt) && /not told/.test(txt), txt.replace(/\s+/g, ' ').slice(0, 120))
+    c('the safe button has focus', (await page.evaluate(() => document.activeElement?.textContent)) === 'Keep it as a like')
+    await page.getByRole('button', { name: 'Keep it as a like' }).click()
+    c('cancelling changes nothing (still a like, match and ranking intact)', mine(1).liked === true && mock.state.matches.some((m) => m.name_id === 1) && mock.state.rankings.some((r) => r.name_id === 1) && (await dlg.count()) === 0)
+    await page.getByRole('button', { name: 'Change to dislike: Name1' }).click()
+    await dlg.waitFor()
+    await page.keyboard.press('Escape')
+    c('Escape also cancels', (await dlg.count()) === 0 && mine(1).liked === true)
+
+    // Confirm.
+    await page.getByRole('button', { name: 'Change to dislike: Name1' }).click()
+    await dlg.waitFor()
+    await page.getByRole('button', { name: 'Remove match' }).click()
+    await page.getByRole('button', { name: /^Likes \(2\)/ }).waitFor()
+    c('confirming saves the dislike and removes the match and its ranking', mine(1).liked === false && !mock.state.matches.some((m) => m.name_id === 1) && !mock.state.rankings.some((r) => r.name_id === 1))
+    c("the partner's own swipe is untouched", mock.state.swipes.some((x) => x.user_id === b.id && x.name_id === 1 && x.liked))
+    await tab(page, 'Matches').click()
+    await page.getByText('No matches yet').first().waitFor()
+    c('the removed match is gone from the Matches tab', true)
+  })
+
   await scenario(`user-switch ${tag}`, vp, async ({ page, mock, c }) => {
     const { nid } = await seedCouple(mock, { surname: 'Alpha', matches: [1, 2] })
     const x = mock.addUser('c@x.test', 'password1', 'Carol')

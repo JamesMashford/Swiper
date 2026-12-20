@@ -54,12 +54,13 @@ export type ScreenProps = {
   signOut: () => Promise<void>
 }
 
-export type TabId = 'swipe' | 'matches' | 'shortlist' | 'settings'
+export type TabId = 'swipe' | 'matches' | 'shortlist' | 'likes' | 'settings'
 
 export const TABS: { id: TabId; label: string }[] = [
   { id: 'swipe', label: 'Swipe' },
   { id: 'matches', label: 'Matches' },
   { id: 'shortlist', label: 'Shortlist' },
+  { id: 'likes', label: 'Likes' },
   { id: 'settings', label: 'Settings' },
 ]
 
