@@ -313,6 +313,12 @@ export function createMock({ origin, names = makeNames() }) {
           const ex = s.swipes.find((x) => x.user_id === me.id && x.name_id === r.name_id)
           if (ex) ex.liked = r.liked
           else s.swipes.push({ user_id: me.id, name_id: r.name_id, liked: r.liked })
+          if (!r.liked && my) {
+            // Like to dislike: the match goes, and with it every ranking and duel for the name.
+            s.matches = s.matches.filter((m) => !(m.nursery_id === my.id && m.name_id === r.name_id))
+            s.rankings = s.rankings.filter((x) => !(x.nursery_id === my.id && x.name_id === r.name_id))
+            s.duels = s.duels.filter((x) => !(x.nursery_id === my.id && (x.winner_name_id === r.name_id || x.loser_name_id === r.name_id)))
+          }
           if (r.liked && my) {
             const other = s.members.find((m) => m.nursery_id === my.id && m.user_id !== me.id)
             if (other && s.swipes.some((x) => x.user_id === other.user_id && x.name_id === r.name_id && x.liked)) mock.addMatch(my.id, r.name_id)

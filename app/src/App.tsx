@@ -5,6 +5,7 @@ import { supabaseConfigured } from './lib/supabase'
 import NurserySetup from './nursery/NurserySetup'
 import { useNursery } from './nursery/useNursery'
 import MatchesScreen from './screens/MatchesScreen'
+import LikesScreen from './screens/LikesScreen'
 import SettingsScreen from './screens/SettingsScreen'
 import ShortlistScreen from './screens/ShortlistScreen'
 import SwipeScreen from './screens/SwipeScreen'
@@ -167,6 +168,7 @@ function Shell({ banner, ...props }: ScreenProps & { banner: Banner | null }) {
           {tab === 'swipe' && <SwipeScreen {...props} onNavigate={change} />}
           {tab === 'matches' && <MatchesScreen {...props} />}
           {tab === 'shortlist' && <ShortlistScreen {...props} />}
+          {tab === 'likes' && <LikesScreen {...props} />}
           {tab === 'settings' && <SettingsScreen {...props} />}
         </div>
       </main>

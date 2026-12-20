@@ -46,10 +46,11 @@ Style tags: classic, modern, vintage, nature, short, long, strong, soft, royal, 
 ## Front end
 - Stack: React 19, Vite, TypeScript, Tailwind 4 (`@import "tailwindcss"`), framer-motion, `@supabase/supabase-js`. Mobile first (390px wide), min 44px touch targets, no horizontal scroll, visible focus states, light theme only for v1.
 - Shared types and constants: `app/src/lib/types.ts`. Do not change them without need; additions are fine.
-- The shell (`app/src/App.tsx`) renders four tabs. Each screen is `app/src/screens/<Name>Screen.tsx` with a default export taking `ScreenProps` (see types.ts). Screens fetch their own data with `supabase`. A screen is mounted only while its tab is active.
+- The shell (`app/src/App.tsx`) renders five tabs (Swipe, Matches, Shortlist, Likes, Settings). Each screen is `app/src/screens/<Name>Screen.tsx` with a default export taking `ScreenProps` (see types.ts). Screens fetch their own data with `supabase`. A screen is mounted only while its tab is active.
 - File ownership while building in parallel (do not edit other tasks' files):
   - swipe task: `src/screens/SwipeScreen.tsx`, `src/swipe/**`, `src/realtime/**`, `src/App.tsx`, `src/ui/**`
   - shortlist task: `src/screens/MatchesScreen.tsx`, `src/screens/ShortlistScreen.tsx`, `src/shortlist/**`
+  - likes task: `src/screens/LikesScreen.tsx` (a person's own likes and dislikes; flipping a Match asks first, the database removes the match, ranking and duels)
   - settings task: `src/screens/SettingsScreen.tsx`, `src/nursery/**`, `public/**`, `index.html`, `vite.config.ts`, `vercel.json`, `README.md`
   - database task: `supabase/migrations/20261110*`, nothing else
   - data task: `supabase/seed/**`, nothing else
