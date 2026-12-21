@@ -6,7 +6,7 @@ import { readFileSync } from 'node:fs'
 import { fold, MARKETS } from './lib.mjs'
 import { readTags } from './tags.mjs'
 import { readSeedNames, FLOORS } from './build-candidates.mjs'
-import { generate } from './build-sql.mjs'
+import { generate, featureBlurb } from './build-sql.mjs'
 
 const SEED = 'supabase/seed/names_starter.sql', CANDS = 'scripts/names/source-data/candidates.json', TAGS = 'scripts/names/source-data/tags', SQL = 'supabase/seed/names_import.sql'
 const errors = []
@@ -64,6 +64,15 @@ for (const t of tags) {
     if (fold(t.display) !== t.key) err(`${at}: display ${t.display} does not fold to key`)
     if (!/^[A-ZÀ-Þ][A-Za-zÀ-ÿ'-]{1,19}$/.test(t.display)) err(`${at}: bad display format`)
   }
+}
+
+// --- generated descriptions: from tags only, short, and no meaning-like wording
+for (const t of tags) {
+  const c = byId.get(`${t.key}/${t.gender}`)
+  if (!c || c.existing) continue
+  const b = featureBlurb(c.display, t.origins, t.style_tags)
+  if (b.length > 90) err(`${t.where} ${t.key}: generated blurb too long (${b.length})`)
+  if (/\bmeaning\b|\bmeans\b/i.test(b) || b.includes('undefined')) err(`${t.where} ${t.key}: generated blurb is odd: ${b}`)
 }
 
 // --- generated SQL is in sync and never touches starters
