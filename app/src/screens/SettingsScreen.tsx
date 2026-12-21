@@ -1,4 +1,4 @@
-import { useRef, useState, type FormEvent, type ReactNode } from 'react'
+import { useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react'
 import { friendlyError } from '../lib/errors'
 import { supabase } from '../lib/supabase'
 import { GENDERS, MARKETS, ORIGINS, type ScreenProps } from '../lib/types'
@@ -27,10 +27,13 @@ function Chip({
   label,
   selected,
   onClick,
+  count,
 }: {
   label: string
   selected: boolean
   onClick: () => void
+  /** How many names this chip holds under the current filters; left out when unknown. */
+  count?: number
 }) {
   return (
     <button
@@ -44,6 +47,13 @@ function Chip({
       }`}
     >
       {label}
+      {count !== undefined && ' '}
+      {count !== undefined && (
+        <span className={`ml-0.5 text-sm tabular-nums ${selected ? 'text-white/85' : 'text-neutral-600'}`}>
+          {count}
+          <span className="sr-only"> names</span>
+        </span>
+      )}
     </button>
   )
 }
@@ -71,6 +81,8 @@ export default function SettingsScreen({
   const [genders, setGenders] = useState<string[]>(nursery.genders)
   const [origins, setOrigins] = useState<string[]>(nursery.origins)
   const [markets, setMarkets] = useState<string[]>(nursery.markets)
+  // Names per origin under the gender and market chips as they are now (not only as saved).
+  const [counts, setCounts] = useState<Record<string, number> | null>(null)
   const [busy, setBusy] = useState<string | null>(null)
   const [error, setError] = useState<string | null>(null)
   const [notice, setNotice] = useState<Record<string, string>>({})
@@ -78,6 +90,23 @@ export default function SettingsScreen({
   const [confirmLeave, setConfirmLeave] = useState(false)
   const [rotated, setRotated] = useState<string | null>(null)
   const codeRef = useRef<HTMLParagraphElement>(null)
+
+  const countKey = `${[...genders].sort().join()}|${[...markets].sort().join()}`
+  useEffect(() => {
+    let stopped = false
+    const [g, m] = countKey.split('|')
+    void supabase
+      .rpc('origin_name_counts', { p_genders: g ? g.split(',') : [], p_markets: m ? m.split(',') : [] })
+      .then(({ data, error: err }) => {
+        if (stopped) return
+        // An older database may not have the function yet: show the chips without counts.
+        if (err || !Array.isArray(data)) return setCounts(null)
+        setCounts(Object.fromEntries((data as { origin: string; names: number }[]).map((r) => [r.origin, r.names])))
+      })
+    return () => {
+      stopped = true
+    }
+  }, [countKey])
 
   function flash(key: string, text: string) {
     setNotice((n) => ({ ...n, [key]: text }))
@@ -333,6 +362,11 @@ export default function SettingsScreen({
         </fieldset>
         <fieldset className="flex flex-col gap-2">
           <legend className="mb-1 text-sm font-medium">Origin (none selected = all origins)</legend>
+          {counts && (
+            <p className="text-sm text-neutral-600">
+              The number on each chip is how many names it holds with your gender and market choices.
+            </p>
+          )}
           <div className="flex flex-wrap gap-2">
             {ORIGINS.map((o) => (
               <Chip
@@ -340,6 +374,7 @@ export default function SettingsScreen({
                 label={o}
                 selected={origins.includes(o)}
                 onClick={() => setOrigins(toggle(origins, o))}
+                count={counts ? (counts[o] ?? 0) : undefined}
               />
             ))}
           </div>
