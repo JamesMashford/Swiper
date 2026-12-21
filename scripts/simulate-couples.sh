@@ -11,11 +11,12 @@ case "$addr" in socket|127.*|::1) ;; *) echo "Refusing: connected to non-local s
 "${P[@]}" -At -c "select 1 from pg_proc where proname = 'suggest_names'" | grep -q 1 \
   || { echo "public.suggest_names not found: run scripts/sim/setup-local-db.sh first" >&2; exit 1; }
 
-# Baseline is the current suggest_names. Add variants as label=schema.function once the Pending
-# boost / Rejected signal exist, e.g. VARIANTS="baseline=public.suggest_names,boost=public.suggest_names_boost".
-# "random=random" adds a no-taste control deck.
+# Variants to compare. sim.* are copies of the current suggest_names with one feature switched off,
+# made by scripts/sim/make-variants.sql: no_pending (no Pending boost), no_rejected (no Rejected
+# signal), plain (neither). "random=random" is a control deck with no taste at all.
+"${P[@]}" -f "$HERE/sim/make-variants.sql"
 exec "${P[@]}" \
   -v couples="${COUPLES:-30}" -v overlaps="${OVERLAPS:-0,0.5,0.9}" -v like_rate="${LIKE_RATE:-0.25}" \
-  -v noise="${NOISE:-0.5}" -v seed="${SEED:-0.42}" -v genders="${GENDERS:-girl}" \
-  -v variants="${VARIANTS:-baseline=public.suggest_names}" -v batch="${BATCH:-10}" \
+  -v noise="${NOISE:-0.5}" -v seed="${SEED:-0.42}" -v genders="${GENDERS:-girl}" -v markets="${MARKETS:-}" \
+  -v variants="${VARIANTS:-full=public.suggest_names,no_pending=sim.suggest_nopending,no_rejected=sim.suggest_norejected,plain=sim.suggest_plain,random=random}" -v batch="${BATCH:-10}" \
   -v max_swipes="${MAX_SWIPES:-20000}" -f "$HERE/sim/simulate-couples.sql"
