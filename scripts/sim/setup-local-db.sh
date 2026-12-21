@@ -31,9 +31,14 @@ tmp="$(mktemp -d)"
 sed -e '/^create extension if not exists vector/d' -e 's/extensions\.vector(384)/real[]/' \
   "$ROOT/supabase/migrations/20261108000000_initial_schema.sql" > "$tmp/m1.sql"
 $P -d "$DB" -f "$tmp/m1.sql"
-for f in 20261108000100_nursery_update_columns 20261108000200_table_grants 20261110000000_v1_features; do
-  $P -d "$DB" -f "$ROOT/supabase/migrations/$f.sql"
+# Every later migration, in order (vector only matters in the first one).
+for f in "$ROOT"/supabase/migrations/*.sql; do
+  case "$(basename "$f")" in 20261108000000_initial_schema.sql) continue;; esac
+  $P -d "$DB" -f "$f" >/dev/null
 done
 $P -d "$DB" -f "$ROOT/supabase/seed/names_starter.sql"
+$P -d "$DB" -f "$ROOT/supabase/seed/names_import.sql"
+# The per-market starter sets exist once they have been generated (scripts/names/pick-starters.mjs).
+[ -f "$ROOT/supabase/seed/starter_markets.sql" ] && $P -d "$DB" -f "$ROOT/supabase/seed/starter_markets.sql"
 rm -rf "$tmp"
 $P -d "$DB" -Atc "select 'names: ' || count(*) from public.names"

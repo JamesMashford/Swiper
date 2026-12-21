@@ -115,5 +115,50 @@ console.log(`Parsed ${total} names: boy=${counts.boy} girl=${counts.girl} neutra
 console.log(`Starters: ${starters.length}, starter origins: ${starterOrigins.size} (${[...starterOrigins].join(', ')})`);
 console.log(`Meaning uncertain (${uncertain.length}): ${uncertain.join(', ')}`);
 if (review.length) { console.log(`\nSyllable heuristic off by one (${review.length}; mostly vowel pairs pronounced separately, e.g. Mia, Noel, Liam; manually reviewed):`); console.log('  ' + review.map(x => x.split(':')[0]).join(', ')); }
+
+// ---- per-market starter sets (issue #14): supabase/seed/starter_markets.sql ----
+// Only when validating the default seed (no path argument) and the sets file exists.
+const setsFile = path.join(here, '..', 'supabase', 'seed', 'starter_markets.sql');
+if (process.argv[2] === undefined && fs.existsSync(setsFile)) {
+  const MARKETS = ['UK', 'US', 'Scandinavia', 'Italy', 'Brazil'];
+  const importSql = fs.readFileSync(path.join(here, '..', 'supabase', 'seed', 'names_import.sql'), 'utf8');
+  const arr = (t) => [...t.matchAll(/'((?:[^']|'')*)'/g)].map((m) => m[1].replace(/''/g, "'"));
+  const known = new Map(rows.map((r) => [`${r.name}/${r.gender}`, r])); // starter seed
+  for (const m of importSql.matchAll(/^\('((?:[^']|'')*)', '(boy|girl|neutral)', array\[([^\]]*)\]::text\[\], '[^']*', array\[([^\]]*)\]::text\[\], \d+, \d+, '(?:[^']|'')*'\)[,;]$/gm)) {
+    known.set(`${m[1].replace(/''/g, "'")}/${m[2]}`, { name: m[1], gender: m[2], origins: arr(m[3]), style_tags: arr(m[4]) });
+  }
+  const inMarket = new Set(); // name/gender/market with a market row in the import
+  for (const m of importSql.matchAll(/^\('((?:[^']|'')*)', '(boy|girl|neutral)', '([A-Za-z]+)', \d+\)[,;]$/gm)) inMarket.add(`${m[1].replace(/''/g, "'")}/${m[2]}/${m[3]}`);
+  const sets = Object.fromEntries(MARKETS.map((m) => [m, []]));
+  const setsSql = fs.readFileSync(setsFile, 'utf8');
+  for (const m of setsSql.matchAll(/^  \('((?:[^']|'')*)', '(boy|girl|neutral)', '([A-Za-z]+)'\)[,;]$/gm)) {
+    const [, rawName, gender, market] = m;
+    const name = rawName.replace(/''/g, "'");
+    if (!sets[market]) { errors.push(`starter set: unknown market ${market}`); continue; }
+    sets[market].push({ name, gender });
+  }
+  for (const market of MARKETS) {
+    const set = sets[market];
+    const label = `starter set ${market}`;
+    if (set.length < 25 || set.length > 35) errors.push(`${label}: ${set.length} names, expected about 30 (25..35)`);
+    if (new Set(set.map((x) => `${x.name}/${x.gender}`)).size !== set.length) errors.push(`${label}: duplicate name`);
+    for (const x of set) {
+      const k = `${x.name}/${x.gender}`;
+      if (!known.has(k)) errors.push(`${label}: ${k} is not in names_starter.sql or names_import.sql`);
+      else if (!inMarket.has(`${k}/${market}`)) errors.push(`${label}: ${k} has no market row in ${market}`);
+    }
+    const g = (x) => set.filter((y) => y.gender === x).length;
+    if (g('boy') < 8) errors.push(`${label}: only ${g('boy')} boys`);
+    if (g('girl') < 8) errors.push(`${label}: only ${g('girl')} girls`);
+    const og = new Set(set.flatMap((x) => known.get(`${x.name}/${x.gender}`)?.origins ?? []));
+    const st = new Set(set.flatMap((x) => known.get(`${x.name}/${x.gender}`)?.style_tags ?? []));
+    if (og.size < 6) errors.push(`${label}: only ${og.size} origins`);
+    if (st.size < 8) errors.push(`${label}: only ${st.size} styles`);
+    console.log(`Starter set ${market}: ${set.length} names (boy ${g('boy')}, girl ${g('girl')}, neutral ${g('neutral')}), ${og.size} origins, ${st.size} styles`);
+  }
+  const flagged = new Set(starters.map((r) => `${r.name}/${r.gender}`));
+  const inAnySet = new Set(Object.values(sets).flat().map((x) => `${x.name}/${x.gender}`));
+  for (const k of flagged) if (!inAnySet.has(k)) errors.push(`starter ${k} is in no market's set`);
+}
 if (errors.length) { console.log(`\nERRORS (${errors.length}):`); errors.forEach(x => console.log('  ' + x)); process.exit(1); }
 console.log('\nOK');
