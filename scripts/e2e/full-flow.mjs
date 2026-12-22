@@ -226,6 +226,11 @@ await step('A creates a nursery and reaches the Swipe tab', async () => {
   await tab(A.page, 'Settings').click()
   code = (await A.page.getByTestId('invite-code').innerText()).trim()
   expect(/^BABY-[A-Z0-9]{4,8}$/.test(code), `unexpected invite code "${code}"`)
+  // Starter decks are per market (#14); a nursery with no market draws from all five sets in random
+  // order, so two partners would rarely meet on the same names. Pick one market so both decks share it.
+  await A.page.getByRole('button', { name: /^UK\b/ }).first().click()
+  await A.page.getByRole('button', { name: 'Save filters' }).click()
+  await A.page.getByText(/Saved/).first().waitFor({ timeout: 10000 })
   await tab(A.page, 'Swipe').click()
   return code
 })
